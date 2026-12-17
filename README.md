@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- PURANJAY.OS // Mission Control Hero -->
-<img src="./hero-cockpit.svg" alt="Puranjay Salaria — PURANJAY.OS Mission Control" width="100%" />
+<img src="./hero-cockpit.svg?v=3" alt="Puranjay Salaria — PURANJAY.OS Mission Control" width="100%" />
 
 <br />
 
