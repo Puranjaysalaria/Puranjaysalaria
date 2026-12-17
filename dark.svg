@@ -335,29 +335,29 @@
     <g transform="translate(20, 258)" class="font-mono" font-size="11.5">
       <text x="0" y="0" class="label-cyan">&gt; Projects</text>
       
-      <!-- Zorvyn Dashboard -->
+      <!-- Munim AI -->
       <circle cx="10" cy="18" r="2" fill="#00f3ff"/>
-      <text x="18" y="22" class="dim-cyan" font-weight="500">Zorvyn Dashboard</text>
-      <text x="145" y="22" class="muted-dots">..............</text>
-      <text x="195" y="22" class="white-text">Dynamic Financial Analytics Platform</text>
+      <text x="18" y="22" class="dim-cyan" font-weight="500">Munim AI</text>
+      <text x="82" y="22" class="muted-dots">...........................</text>
+      <text x="195" y="22" class="white-text">Voice-First Kirana PWA &amp; Ledger</text>
 
-      <!-- Expense Tracker -->
+      <!-- Minimi AI -->
       <circle cx="10" cy="38" r="2" fill="#00f3ff"/>
-      <text x="18" y="42" class="dim-cyan" font-weight="500">Expense Tracker</text>
-      <text x="140" y="42" class="muted-dots">...............</text>
-      <text x="195" y="42" class="white-text">Full-Stack Budget Monitoring System</text>
+      <text x="18" y="42" class="dim-cyan" font-weight="500">Minimi AI</text>
+      <text x="90" y="42" class="muted-dots">.........................</text>
+      <text x="195" y="42" class="white-text">Memory-Persistent AI Search Agent</text>
 
-      <!-- Joineazy -->
+      <!-- AnswerGit -->
       <circle cx="10" cy="58" r="2" fill="#00f3ff"/>
-      <text x="18" y="62" class="dim-cyan" font-weight="500">Joineazy</text>
-      <text x="80" y="62" class="muted-dots">...........................</text>
-      <text x="195" y="62" class="white-text">Collaborative Community Platform</text>
+      <text x="18" y="62" class="dim-cyan" font-weight="500">AnswerGit</text>
+      <text x="90" y="62" class="muted-dots">.........................</text>
+      <text x="195" y="62" class="white-text">Next.js AI Repo Intelligence Tool</text>
 
-      <!-- Game Findy -->
+      <!-- Zorvyn Finance -->
       <circle cx="10" cy="78" r="2" fill="#00f3ff"/>
-      <text x="18" y="82" class="dim-cyan" font-weight="500">Game Findy</text>
-      <text x="100" y="82" class="muted-dots">......................</text>
-      <text x="195" y="82" class="white-text">Gaming Discovery Engine with EJS</text>
+      <text x="18" y="82" class="dim-cyan" font-weight="500">Zorvyn Finance</text>
+      <text x="128" y="82" class="muted-dots">.................</text>
+      <text x="195" y="82" class="white-text">Full-Stack Financial Analytics App</text>
     </g>
 
     <!-- Links Section -->
