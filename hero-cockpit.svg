@@ -1,164 +1,312 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="100%" height="100%">
   <defs>
-    <radialGradient id="bg-core" cx="25%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#0b1d3a"/>
-      <stop offset="50%" stop-color="#050b18"/>
+    <!-- Deep Space / Cyber Studio Background -->
+    <radialGradient id="studio-bg" cx="65%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#060b16"/>
       <stop offset="100%" stop-color="#02040a"/>
     </radialGradient>
 
-    <linearGradient id="neon-arc" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="neon-border" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#00f3ff"/>
       <stop offset="50%" stop-color="#8b5cf6"/>
       <stop offset="100%" stop-color="#ec4899"/>
     </linearGradient>
 
-    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ai-btn-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#00f3ff"/>
+    </linearGradient>
+
+    <linearGradient id="hero-name" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
 
-    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00f3ff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#00f3ff" stop-opacity="0.16"/>
-    </linearGradient>
-
-    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <filter id="glow-strong" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="cursor-shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#00f3ff" flood-opacity="0.65"/>
     </filter>
 
-    <pattern id="micro-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00f3ff" stroke-width="0.5" stroke-opacity="0.08"/>
+    <pattern id="dot-matrix" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.9" fill="#38bdf8" opacity="0.16"/>
     </pattern>
 
-    <clipPath id="cockpit-clip">
-      <rect x="8" y="8" width="1084" height="404" rx="22"/>
+    <clipPath id="frame-clip">
+      <rect x="6" y="6" width="1088" height="428" rx="20"/>
+    </clipPath>
+
+    <!-- Live Typing ClipPaths (10s synchronized story loop) -->
+    <clipPath id="type-1">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;330;330;0" keyTimes="0;0.18;0.94;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type-2">
+      <rect x="0" y="10" width="0" height="24">
+        <animate attributeName="width" values="0;0;330;330;0" keyTimes="0;0.18;0.36;0.94;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type-3">
+      <rect x="0" y="36" width="0" height="24">
+        <animate attributeName="width" values="0;0;330;330;0" keyTimes="0;0.36;0.54;0.94;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type-4">
+      <rect x="0" y="62" width="0" height="24">
+        <animate attributeName="width" values="0;0;330;330;0" keyTimes="0;0.54;0.70;0.94;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type-5">
+      <rect x="0" y="88" width="0" height="24">
+        <animate attributeName="width" values="0;0;330;330;0" keyTimes="0;0.70;0.84;0.94;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
     </clipPath>
   </defs>
 
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
-    @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spin-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    .ring-cw { transform-origin: 185px 215px; animation: spin-cw 18s linear infinite; }
-    .ring-ccw { transform-origin: 185px 215px; animation: spin-ccw 12s linear infinite; }
-    .cursor { animation: blink 0.9s infinite; }
-    .pulse-dot { animation: pulse 2s ease-in-out infinite; }
+    .blink { animation: blink 0.85s infinite; }
   </style>
 
-  <!-- Outer Frame -->
-  <rect x="8" y="8" width="1084" height="404" rx="22" fill="url(#bg-core)" stroke="url(#neon-arc)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <!-- Outer Housing -->
+  <rect x="6" y="6" width="1088" height="428" rx="20" fill="url(#studio-bg)" stroke="url(#neon-border)" stroke-width="1.6" stroke-opacity="0.6"/>
 
-  <g clip-path="url(#cockpit-clip)">
-    <!-- Subtle Tech Grid -->
-    <rect x="8" y="8" width="1084" height="404" fill="url(#micro-grid)"/>
+  <g clip-path="url(#frame-clip)">
+    <rect x="6" y="6" width="1088" height="428" fill="url(#dot-matrix)"/>
 
-    <!-- Perspective Cyber Floor Lines -->
-    <g stroke="#00f3ff" stroke-opacity="0.1" stroke-width="1">
-      <line x1="0" y1="360" x2="1100" y2="360"/>
-      <line x1="0" y1="382" x2="1100" y2="382"/>
-      <line x1="550" y1="330" x2="100" y2="412"/>
-      <line x1="550" y1="330" x2="320" y2="412"/>
-      <line x1="550" y1="330" x2="550" y2="412"/>
-      <line x1="550" y1="330" x2="780" y2="412"/>
-      <line x1="550" y1="330" x2="1000" y2="412"/>
+    <!-- Top Studio Header Bar -->
+    <rect x="6" y="6" width="1088" height="40" fill="#030712" fill-opacity="0.9"/>
+    <line x1="6" y1="46" x2="1094" y2="46" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="30" cy="26" r="5" fill="#ff5f56"/>
+    <circle cx="48" cy="26" r="5" fill="#ffbd2e"/>
+    <circle cx="66" cy="26" r="5" fill="#27c93f"/>
+    <text x="88" y="30" class="mono" font-size="11.5" fill="#94a3b8">
+      <tspan fill="#00f3ff" font-weight="700">PURANJAY.STUDIO</tspan> — live-ai-workspace.tsx
+    </text>
+
+    <!-- Top Right Status Pill -->
+    <rect x="854" y="14" width="222" height="24" rx="12" fill="#052e23" stroke="#10b981" stroke-opacity="0.6"/>
+    <circle cx="871" cy="26" r="4" fill="#10b981" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="883" y="30" class="mono" font-size="10.5" font-weight="700" fill="#6ee7b7">OPEN TO SWE &amp; AI ROLES</text>
+
+    <!-- ==================== LEFT: LIVE TYPING AI CODE EDITOR ==================== -->
+    <g transform="translate(24, 62)">
+      <rect x="0" y="0" width="405" height="352" rx="14" fill="#030814" fill-opacity="0.95" stroke="#1e3a5f" stroke-width="1.3"/>
+
+      <!-- Editor Tab Bar -->
+      <rect x="0" y="0" width="405" height="32" rx="14" fill="#091122"/>
+      <rect x="0" y="18" width="405" height="14" fill="#091122"/>
+      <rect x="12" y="6" width="128" height="22" rx="6" fill="#0f1c36" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="24" y="21" class="mono" font-size="10.5" fill="#38bdf8">⚡ architect.ts</text>
+      <text x="154" y="21" class="mono" font-size="10.5" fill="#475569">munim-ai.tsx</text>
+
+      <!-- Line Numbers -->
+      <g class="mono" font-size="11" fill="#334155" transform="translate(14, 62)">
+        <text x="0" y="0">01</text>
+        <text x="0" y="26">02</text>
+        <text x="0" y="52">03</text>
+        <text x="0" y="78">04</text>
+        <text x="0" y="104">05</text>
+        <text x="0" y="130">06</text>
+        <text x="0" y="156">07</text>
+      </g>
+
+      <!-- Live Typing Code Lines -->
+      <g class="mono" font-size="11.5" transform="translate(42, 62)">
+        <g clip-path="url(#type-1)">
+          <text x="0" y="0"><tspan fill="#c084fc">const</tspan> <tspan fill="#38bdf8">dev</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#34d399">"Puranjay Salaria"</tspan><tspan fill="#94a3b8">;</tspan></text>
+        </g>
+        <g clip-path="url(#type-2)">
+          <text x="0" y="26"><tspan fill="#c084fc">const</tspan> <tspan fill="#38bdf8">craft</tspan> <tspan fill="#94a3b8">=</tspan> [<tspan fill="#fbbf24">"AI"</tspan>, <tspan fill="#fbbf24">"Next.js"</tspan>, <tspan fill="#fbbf24">"PWA"</tspan>];</text>
+        </g>
+        <g clip-path="url(#type-3)">
+          <text x="0" y="52"><tspan fill="#c084fc">await</tspan> <tspan fill="#60a5fa">ship</tspan>(<tspan fill="#34d399">"MunimAI"</tspan>, { <tspan fill="#f472b6">voice</tspan>: <tspan fill="#00f3ff">true</tspan> });</text>
+        </g>
+        <g clip-path="url(#type-4)">
+          <text x="0" y="78"><tspan fill="#c084fc">await</tspan> <tspan fill="#60a5fa">agent</tspan>(<tspan fill="#34d399">"Minimi"</tspan>, <tspan fill="#fbbf24">"Gemini+FTS5"</tspan>);</text>
+        </g>
+        <g clip-path="url(#type-5)">
+          <text x="0" y="104"><tspan fill="#64748b">// ✨ AI Build: 76 tests passing</tspan></text>
+        </g>
+        <text x="0" y="132" fill="#00f3ff" class="blink">▊</text>
+      </g>
+
+      <!-- AI Copilot Prompt Box at Bottom of IDE -->
+      <rect x="14" y="220" width="377" height="116" rx="10" fill="#071024" stroke="#8b5cf6" stroke-opacity="0.45"/>
+      <text x="26" y="242" class="mono" font-size="10.5" font-weight="700" fill="#c4b5fd">✨ AI COPILOT // LIVE SYNTHESIS</text>
+      <text x="26" y="264" class="sans" font-size="12" fill="#cbd5e1">Compiling live UI preview, voice waveforms,</text>
+      <text x="26" y="281" class="sans" font-size="12" fill="#94a3b8">&amp; neural graph from TypeScript AST...</text>
+
+      <!-- Interactive Generate Button (pulses when AI cursor clicks it) -->
+      <rect x="26" y="296" width="150" height="28" rx="7" fill="url(#ai-btn-grad)">
+        <animate attributeName="opacity" values="0.85;1;0.85" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="101" y="314" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#020617">⚡ GENERATE UI</text>
+
+      <!-- Click Ripple on Button -->
+      <circle cx="101" cy="310" r="4" fill="none" stroke="#ffffff" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="4;28" begin="1.5s;11.5s" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" begin="1.5s;11.5s" dur="0.7s" repeatCount="indefinite"/>
+      </circle>
+
+      <text x="192" y="314" class="mono" font-size="10.5" fill="#10b981">● 60fps SVG Render</text>
     </g>
 
-    <!-- Ambient Traveling Scan Beam -->
-    <rect x="8" y="0" width="1084" height="2" fill="url(#neon-arc)" opacity="0.35">
-      <animate attributeName="y" values="42;400;42" dur="9s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Top HUD Bar -->
-    <rect x="8" y="8" width="1084" height="42" fill="#030814" fill-opacity="0.85"/>
-    <line x1="8" y1="50" x2="1092" y2="50" stroke="#00f3ff" stroke-opacity="0.2" stroke-width="1"/>
-
-    <circle cx="34" cy="29" r="5" fill="#ff5f56"/>
-    <circle cx="52" cy="29" r="5" fill="#ffbd2e"/>
-    <circle cx="70" cy="29" r="5" fill="#27c93f"/>
-    <text x="92" y="33" class="mono" font-size="12" fill="#38bdf8" letter-spacing="1">PURANJAY.OS // v2.6.0-PROD</text>
-
-    <!-- Top-Right Live Status Pill -->
-    <rect x="855" y="17" width="215" height="24" rx="12" fill="#06281e" stroke="#00ff88" stroke-width="1" stroke-opacity="0.6"/>
-    <circle cx="872" cy="29" r="4" fill="#00ff88" class="pulse-dot" filter="url(#glow-soft)"/>
-    <text x="884" y="33" class="mono" font-size="11" font-weight="600" fill="#6ee7b7">OPEN TO SWE &amp; AI ROLES</text>
-
-    <!-- LEFT: NEURAL HUD REACTOR EMBLEM -->
+    <!-- ==================== NEURAL DATA BRIDGE (PACKETS FLYING) ==================== -->
     <g>
-      <!-- Ambient Core Halo -->
-      <circle cx="185" cy="215" r="105" fill="#00f3ff" fill-opacity="0.04"/>
-      <circle cx="185" cy="215" r="82" fill="#8b5cf6" fill-opacity="0.05"/>
+      <path id="bridge-1" d="M 432 165 C 460 165, 455 140, 485 140" fill="none" stroke="#00f3ff" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+      <path id="bridge-2" d="M 432 245 C 460 245, 455 245, 485 245" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+      <path id="bridge-3" d="M 432 325 C 460 325, 455 345, 485 345" fill="none" stroke="#ec4899" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="4 4"/>
 
-      <!-- Outer Rotating Dashed Ring -->
-      <circle cx="185" cy="215" r="112" fill="none" stroke="#00f3ff" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="18 12 4 12" class="ring-cw"/>
-
-      <!-- Middle Counter-Rotating Gradient Arc -->
-      <circle cx="185" cy="215" r="92" fill="none" stroke="url(#neon-arc)" stroke-width="3" stroke-dasharray="90 55 35 55" stroke-linecap="round" filter="url(#glow-soft)" class="ring-ccw"/>
-
-      <!-- Inner Ticks Ring -->
-      <circle cx="185" cy="215" r="72" fill="#030a18" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="3 7"/>
-
-      <!-- Center Core Monogram -->
-      <circle cx="185" cy="215" r="54" fill="#051329" stroke="#00f3ff" stroke-width="1.8" filter="url(#glow-soft)"/>
-      <text x="185" y="226" text-anchor="middle" class="mono" font-size="36" font-weight="800" fill="#00f3ff" filter="url(#glow-strong)">PS</text>
-      <text x="185" y="246" text-anchor="middle" class="mono" font-size="9" fill="#94a3b8" letter-spacing="2">CORE.ACTIVE</text>
-
-      <!-- Bottom Telemetry Pills under Reactor -->
-      <rect x="78" y="346" width="214" height="24" rx="6" fill="#0a1628" stroke="#1e3a5f" stroke-width="1"/>
-      <text x="185" y="362" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">TIET PATIALA • 28+ REPOS • INDIA</text>
+      <circle r="3.5" fill="#00f3ff" filter="url(#glow)">
+        <animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#bridge-1"/></animateMotion>
+      </circle>
+      <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+        <animateMotion dur="2.0s" begin="0.4s" repeatCount="indefinite"><mpath href="#bridge-2"/></animateMotion>
+      </circle>
+      <circle r="3.5" fill="#ec4899" filter="url(#glow)">
+        <animateMotion dur="1.8s" begin="0.8s" repeatCount="indefinite"><mpath href="#bridge-3"/></animateMotion>
+      </circle>
     </g>
 
-    <!-- RIGHT: HERO IDENTITY + LIVE BOOT TERMINAL -->
-    <g transform="translate(345, 86)">
-      <text x="0" y="0" class="mono" font-size="12" fill="#a78bfa" letter-spacing="2.5">// SYSTEM ARCHITECT &amp; PRODUCT ENGINEER</text>
-      <text x="0" y="48" class="sans" font-size="46" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">Puranjay Salaria</text>
-      <text x="0" y="78" class="sans" font-size="16.5" fill="#cbd5e1">
-        Building <tspan fill="#00f3ff" font-weight="600">Voice-First PWAs</tspan>, <tspan fill="#a78bfa" font-weight="600">Persistent-Memory AI Agents</tspan> &amp; <tspan fill="#f472b6" font-weight="600">High-Craft Web Apps</tspan>
+    <!-- ==================== RIGHT: LIVE HOLOGRAPHIC PREVIEW CANVAS ==================== -->
+    <g transform="translate(486, 62)">
+      <rect x="0" y="0" width="590" height="352" rx="14" fill="#040b18" fill-opacity="0.92" stroke="#00f3ff" stroke-width="1.2" stroke-opacity="0.35"/>
+
+      <!-- Preview Top Pill -->
+      <text x="20" y="28" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="1.5">LIVE PREVIEW // HOLOGRAPHIC RENDER</text>
+      <text x="570" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">TIET PATIALA • INDIA</text>
+
+      <!-- Big Identity Header -->
+      <text x="20" y="76" class="sans" font-size="42" font-weight="800" fill="url(#hero-name)" letter-spacing="-0.5">Puranjay Salaria</text>
+      <text x="20" y="102" class="sans" font-size="14.5" fill="#cbd5e1">
+        Full-Stack Architect • <tspan fill="#00f3ff" font-weight="600">Voice-First PWAs</tspan> • <tspan fill="#c084fc" font-weight="600">Applied AI Systems</tspan>
       </text>
 
-      <!-- Live Terminal Console Box -->
-      <rect x="0" y="102" width="705" height="175" rx="12" fill="#020611" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
-      <rect x="0" y="102" width="705" height="28" rx="12" fill="#0b1324"/>
-      <rect x="0" y="118" width="705" height="12" fill="#0b1324"/>
-      <text x="16" y="120" class="mono" font-size="11" fill="#64748b">zsh — puranjay@cockpit:~/production</text>
-
-      <!-- Animated Terminal Lines -->
-      <g class="mono" font-size="12.5" transform="translate(18, 152)">
-        <text x="0" y="0">
-          <tspan fill="#00ff88">➜</tspan> <tspan fill="#38bdf8">~/munim-ai</tspan> <tspan fill="#e2e8f0">Voice-first Kirana PWA (Hindi/Punjabi STT + Supabase RLS)</tspan>
-          <tspan fill="#00ff88" x="595">[76 TESTS PASS]</tspan>
-        </text>
-        <text x="0" y="26">
-          <tspan fill="#00ff88">➜</tspan> <tspan fill="#a78bfa">~/minimi-ai</tspan> <tspan fill="#e2e8f0">Conversational Agent (SQLite FTS5 + Gemini + Tavily)</tspan>
-          <tspan fill="#38bdf8" x="620">[ONLINE]</tspan>
-        </text>
-        <text x="0" y="52">
-          <tspan fill="#00ff88">➜</tspan> <tspan fill="#f472b6">~/answergit</tspan> <tspan fill="#e2e8f0">Next.js 15 AI Repository Intelligence &amp; Q&amp;A Engine</tspan>
-          <tspan fill="#38bdf8" x="620">[DEPLOYED]</tspan>
-        </text>
-        <text x="0" y="78">
-          <tspan fill="#00ff88">➜</tspan> <tspan fill="#fbbf24">~/zorvyn</tspan> <tspan fill="#e2e8f0">Full-Stack Financial Analytics (Prisma + PostgreSQL)</tspan>
-          <tspan fill="#38bdf8" x="620">[ACTIVE]</tspan>
-        </text>
-        <text x="0" y="106">
-          <tspan fill="#00f3ff">puranjay@cockpit:~$</tspan> <tspan fill="#94a3b8">ready to ship high-impact software</tspan><tspan fill="#00f3ff" class="cursor"> ▊</tspan>
-        </text>
+      <!-- Live Materializing Mini-Widgets Row -->
+      <!-- Widget 1: Munim Voice Synth -->
+      <g transform="translate(20, 124)">
+        <rect x="0" y="0" width="174" height="128" rx="12" fill="#071a18" stroke="#10b981" stroke-opacity="0.5">
+          <animate attributeName="stroke-opacity" values="0.4;0.95;0.4" dur="4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="24" class="mono" font-size="10" font-weight="700" fill="#34d399">VOICE.ENGINE</text>
+        <text x="14" y="42" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Munim AI</text>
+        <!-- Bouncing Waveform -->
+        <g transform="translate(18, 60)">
+          <rect x="0" y="14" width="6" height="18" rx="3" fill="#f5a524">
+            <animate attributeName="height" values="12;36;12" dur="1.0s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="18;6;18" dur="1.0s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="14" y="8" width="6" height="30" rx="3" fill="#10b981">
+            <animate attributeName="height" values="34;12;34" dur="0.85s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="7;18;7" dur="0.85s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="28" y="4" width="6" height="38" rx="3" fill="#34d399">
+            <animate attributeName="height" values="16;42;16" dur="1.2s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="16;3;16" dur="1.2s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="42" y="10" width="6" height="26" rx="3" fill="#fbbf24">
+            <animate attributeName="height" values="32;14;32" dur="0.95s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="8;17;8" dur="0.95s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="56" y="16" width="6" height="14" rx="3" fill="#10b981">
+            <animate attributeName="height" values="14;34;14" dur="1.1s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="17;7;17" dur="1.1s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <text x="14" y="114" class="mono" font-size="9.5" fill="#6ee7b7">Hindi/Punjabi STT</text>
       </g>
+
+      <!-- Widget 2: Minimi Neural Graph -->
+      <g transform="translate(208, 124)">
+        <rect x="0" y="0" width="174" height="128" rx="12" fill="#130b29" stroke="#a78bfa" stroke-opacity="0.5">
+          <animate attributeName="stroke-opacity" values="0.4;0.95;0.4" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="24" class="mono" font-size="10" font-weight="700" fill="#c4b5fd">MEMORY.GRAPH</text>
+        <text x="14" y="42" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Minimi AI</text>
+        <!-- Neural Nodes -->
+        <g transform="translate(28, 56)">
+          <line x1="12" y1="22" x2="54" y2="8" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
+          <line x1="12" y1="22" x2="54" y2="36" stroke="#00f3ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="54" y1="8" x2="96" y2="22" stroke="#00f3ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="54" y1="36" x2="96" y2="22" stroke="#f472b6" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="12" cy="22" r="5" fill="#a78bfa"><animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/></circle>
+          <circle cx="54" cy="8" r="4.5" fill="#00f3ff"><animate attributeName="r" values="6;3.5;6" dur="2.1s" repeatCount="indefinite"/></circle>
+          <circle cx="54" cy="36" r="4.5" fill="#38bdf8"><animate attributeName="r" values="3.5;6;3.5" dur="1.7s" repeatCount="indefinite"/></circle>
+          <circle cx="96" cy="22" r="5" fill="#f472b6"><animate attributeName="r" values="4;7;4" dur="2.3s" repeatCount="indefinite"/></circle>
+        </g>
+        <text x="14" y="114" class="mono" font-size="9.5" fill="#c4b5fd">Gemini + SQLite FTS5</text>
+      </g>
+
+      <!-- Widget 3: Zorvyn Live Chart -->
+      <g transform="translate(396, 124)">
+        <rect x="0" y="0" width="174" height="128" rx="12" fill="#071929" stroke="#38bdf8" stroke-opacity="0.5">
+          <animate attributeName="stroke-opacity" values="0.4;0.95;0.4" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="24" class="mono" font-size="10" font-weight="700" fill="#7dd3fc">SYSTEM.METRICS</text>
+        <text x="14" y="42" class="sans" font-size="14" font-weight="700" fill="#f8fafc">28+ Repos</text>
+        <!-- Animated Bars -->
+        <g transform="translate(24, 56)">
+          <rect x="0" y="24" width="12" height="18" rx="3" fill="#0284c7">
+            <animate attributeName="height" values="14;26;14" dur="2s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="28;16;28" dur="2s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="20" y="14" width="12" height="28" rx="3" fill="#38bdf8">
+            <animate attributeName="height" values="28;16;28" dur="1.8s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="14;26;14" dur="1.8s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="40" y="8" width="12" height="34" rx="3" fill="#00f3ff">
+            <animate attributeName="height" values="22;36;22" dur="2.2s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="20;6;20" dur="2.2s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="60" y="4" width="12" height="38" rx="3" fill="#10b981">
+            <animate attributeName="height" values="30;40;30" dur="1.6s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="12;2;12" dur="1.6s" repeatCount="indefinite"/>
+          </rect>
+          <rect x="80" y="12" width="12" height="30" rx="3" fill="#34d399">
+            <animate attributeName="height" values="20;34;20" dur="1.9s" repeatCount="indefinite"/>
+            <animate attributeName="y" values="22;8;22" dur="1.9s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <text x="14" y="114" class="mono" font-size="9.5" fill="#7dd3fc">Next.js • Prisma • TS</text>
+      </g>
+
+      <!-- Bottom Live Pipeline Bar -->
+      <rect x="20" y="272" width="550" height="60" rx="10" fill="#081224" stroke="#1e293b"/>
+      <text x="36" y="296" class="mono" font-size="11" fill="#94a3b8">
+        <tspan fill="#00f3ff" font-weight="700">▶ LIVE PIPELINE:</tspan> TypeScript AST → Gemini Synthesis → Production PWA
+      </text>
+      <!-- Progress Bar -->
+      <rect x="36" y="310" width="518" height="6" rx="3" fill="#0f172a"/>
+      <rect x="36" y="310" width="0" height="6" rx="3" fill="url(#neon-border)">
+        <animate attributeName="width" values="40;518;40" dur="6s" repeatCount="indefinite"/>
+      </rect>
     </g>
+
+    <!-- ==================== FLOATING ANIMATED AI CURSOR ==================== -->
+    <g filter="url(#cursor-shadow)">
+      <animateMotion dur="10s" repeatCount="indefinite"
+        path="M 125 372 C 210 350, 420 260, 590 250 C 680 245, 740 245, 790 250 C 860 255, 930 255, 975 245 C 880 310, 420 385, 125 372">
+      </animateMotion>
+      <!-- Cursor Arrow -->
+      <path d="M 0 0 L 0 18 L 4.5 14 L 8.5 21 L 11 19.5 L 7 12.5 L 13 12.5 Z" fill="#00f3ff" stroke="#ffffff" stroke-width="1.2"/>
+      <!-- Cursor Name Pill -->
+      <rect x="14" y="14" width="94" height="20" rx="10" fill="#0f172a" stroke="#00f3ff" stroke-width="1.1"/>
+      <text x="61" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#e0f2fe">✨ AI Cursor</text>
+    </g>
+
   </g>
 </svg>
