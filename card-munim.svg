@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="c1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081b18"/>
+      <stop offset="100%" stop-color="#040b14"/>
+    </linearGradient>
+    <linearGradient id="c1-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5a524"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="516" height="196" rx="16" fill="url(#c1-bg)" stroke="url(#c1-border)" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Top Pill & Live Badge -->
+  <rect x="20" y="18" width="106" height="22" rx="11" fill="#f5a524" fill-opacity="0.15" stroke="#f5a524" stroke-opacity="0.5"/>
+  <text x="73" y="33" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#fbbf24">FLAGSHIP PWA</text>
+
+  <circle cx="432" cy="29" r="3.5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="442" y="33" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#6ee7b7">LIVE APP ↗</text>
+
+  <!-- Title & Desc -->
+  <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Munim AI</text>
+  <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#cbd5e1">Voice-first kirana business assistant &amp; digital ledger.</text>
+  <text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#94a3b8">Hindi/Punjabi STT • Supabase RLS • Offline Sync • 76 Tests</text>
+
+  <!-- Animated Voice Waveform Micro-Visual (Bottom Right) -->
+  <g transform="translate(380, 62)">
+    <rect x="0" y="20" width="6" height="22" rx="3" fill="#f5a524">
+      <animate attributeName="height" values="14;44;14" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="24;9;24" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="10" width="6" height="42" rx="3" fill="#fbbf24">
+      <animate attributeName="height" values="42;16;42" dur="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="10;23;10" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="6" width="6" height="50" rx="3" fill="#10b981">
+      <animate attributeName="height" values="20;52;20" dur="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="21;5;21" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="36" y="14" width="6" height="34" rx="3" fill="#34d399">
+      <animate attributeName="height" values="38;14;38" dur="1.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="12;24;12" dur="1.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="48" y="18" width="6" height="26" rx="3" fill="#f5a524">
+      <animate attributeName="height" values="16;40;16" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="23;11;23" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="60" y="22" width="6" height="18" rx="3" fill="#10b981">
+      <animate attributeName="height" values="30;12;30" dur="0.85s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="16;25;16" dur="0.85s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(20, 152)" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#e2e8f0">
+    <rect x="0" y="0" width="84" height="24" rx="6" fill="#0f2922" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="42" y="16" text-anchor="middle">TypeScript</text>
+    <rect x="92" y="0" width="58" height="24" rx="6" fill="#0f2922" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="121" y="16" text-anchor="middle">React</text>
+    <rect x="158" y="0" width="76" height="24" rx="6" fill="#0f2922" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="196" y="16" text-anchor="middle">Supabase</text>
+    <rect x="242" y="0" width="82" height="24" rx="6" fill="#0f2922" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="283" y="16" text-anchor="middle">IndexedDB</text>
+  </g>
+</svg>
