@@ -31,37 +31,51 @@
     </filter>
 
     <filter id="cursor-drop" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.75"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.8"/>
     </filter>
 
     <clipPath id="canvas-clip">
       <rect x="6" y="6" width="1088" height="448" rx="18"/>
     </clipPath>
 
-    <!-- Text Typing ClipPaths synchronized to 12s build loop -->
-    <clipPath id="clip-role">
-      <rect x="0" y="-14" width="0" height="22">
-        <animate attributeName="width" values="0;0;460;460;0" keyTimes="0;0.24;0.38;0.94;1" dur="12s" repeatCount="indefinite"/>
+    <!-- ==================== TYPING CLIP-PATHS (BUILD FORWARD -> HOLD -> REVERSE UN-TYPE) ==================== -->
+    <!-- Hero Name (0.14->0.19 build, 0.85->0.89 reverse) -->
+    <clipPath id="clip-name">
+      <rect x="0" y="-42" width="0" height="54">
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.14;0.19;0.85;0.89;1" dur="20s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
+    <!-- Hero Role (0.19->0.24 build, 0.82->0.85 reverse) -->
+    <clipPath id="clip-role">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;0;440;440;0;0" keyTimes="0;0.19;0.24;0.82;0.85;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <!-- AboutMe Lines (0.24->0.36 build, 0.74->0.82 reverse) -->
     <clipPath id="clip-bio-1">
       <rect x="0" y="-14" width="0" height="22">
-        <animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.36;0.46;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.24;0.27;0.80;0.82;1" dur="20s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="clip-bio-2">
       <rect x="0" y="-14" width="0" height="22">
-        <animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.45;0.55;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.27;0.30;0.78;0.80;1" dur="20s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="clip-bio-3">
       <rect x="0" y="-14" width="0" height="22">
-        <animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.54;0.64;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.30;0.33;0.76;0.78;1" dur="20s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="clip-bio-4">
       <rect x="0" y="-14" width="0" height="22">
-        <animate attributeName="width" values="0;0;360;360;0" keyTimes="0;0.63;0.73;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.33;0.36;0.74;0.76;1" dur="20s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip-bio-5">
+      <rect x="0" y="-14" width="0" height="22">
+        <animate attributeName="width" values="0;0;360;360;0;0" keyTimes="0;0.36;0.39;0.72;0.74;1" dur="20s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
@@ -69,15 +83,12 @@
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    .blink { animation: blink 0.85s infinite; }
   </style>
 
   <!-- Outer Frame -->
   <rect x="6" y="6" width="1088" height="448" rx="18" fill="url(#canvas-bg)" stroke="url(#accent-grad)" stroke-width="1.5" stroke-opacity="0.55"/>
 
   <g clip-path="url(#canvas-clip)">
-    <!-- Blank Design Tool Grid -->
     <rect x="6" y="6" width="1088" height="448" fill="url(#figma-dots)"/>
 
     <!-- ==================== TOP MULTIPLAYER TOOLBAR ==================== -->
@@ -88,7 +99,7 @@
     <circle cx="46" cy="28" r="5" fill="#ffbd2e"/>
     <circle cx="64" cy="28" r="5" fill="#27c93f"/>
     <text x="86" y="32" class="mono" font-size="11.5" fill="#94a3b8">
-      <tspan fill="#f8fafc" font-weight="700">puranjay_profile.fig</tspan>  <tspan fill="#475569">/</tspan>  <tspan fill="#38bdf8">building-live</tspan>
+      <tspan fill="#f8fafc" font-weight="700">puranjay_profile.fig</tspan>  <tspan fill="#475569">/</tspan>  <tspan fill="#38bdf8">multiplayer-build</tspan>
     </text>
 
     <!-- 4 Collaborator Avatars + Live Pill -->
@@ -112,65 +123,80 @@
       <text x="125" y="18" class="mono" font-size="10" font-weight="700" fill="#6ee7b7">4 EDITORS • OPEN TO SWE &amp; AI</text>
     </g>
 
-    <!-- Smart Snap Alignment Guides (flash when boxes snap) -->
+    <!-- Smart Snap Alignment Guides -->
     <line x1="56" y1="62" x2="56" y2="438" stroke="#ec4899" stroke-width="1" stroke-dasharray="4 4">
-      <animate attributeName="opacity" values="0;0.6;0;0.5;0" keyTimes="0;0.22;0.30;0.50;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0;0.5;0;0" keyTimes="0;0.13;0.20;0.88;0.95;1" dur="20s" repeatCount="indefinite"/>
     </line>
     <line x1="576" y1="62" x2="576" y2="438" stroke="#00f3ff" stroke-width="1" stroke-dasharray="4 4">
-      <animate attributeName="opacity" values="0;0;0.6;0" keyTimes="0;0.32;0.52;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.55;0;0" keyTimes="0;0.20;0.31;0.70;1" dur="20s" repeatCount="indefinite"/>
     </line>
 
-    <!-- ==================== PIECE 1: HERO IDENTITY (DRAGGED CORNER-TO-CORNER BY PURANJAY) ==================== -->
+    <!-- ==================== PIECE 1: HERO IDENTITY (DRAGGED BY PURANJAY 0.02->0.14, COLLAPSED 0.89->0.96) ==================== -->
     <g transform="translate(56, 76)">
-      <!-- Frame dragged from 0x0 to 490x126 -->
-      <rect x="0" y="0" width="0" height="0" fill="#00f3ff" fill-opacity="0.04" stroke="#00f3ff" stroke-width="1.5">
-        <animate attributeName="width" values="0;0;490;490;0" keyTimes="0;0.04;0.22;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="height" values="0;0;126;126;0" keyTimes="0;0.04;0.22;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.04;0.22;0.94;1" dur="12s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="0" height="0" fill="#00f3ff" fill-opacity="0.04" stroke="#00f3ff" stroke-width="1.5" opacity="0">
+        <animate attributeName="width" values="0;0;490;490;0;0" keyTimes="0;0.02;0.14;0.89;0.96;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="0;0;126;126;0;0" keyTimes="0;0.02;0.14;0.89;0.96;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.02;0.14;0.95;0.96;1" dur="20s" repeatCount="indefinite"/>
       </rect>
 
-      <!-- Top-left anchor handle -->
+      <!-- Top-left anchor -->
       <rect x="-3.5" y="-3.5" width="7" height="7" fill="#0b1120" stroke="#00f3ff" stroke-width="1.5" opacity="0">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.95;0.96;1" dur="20s" repeatCount="indefinite"/>
       </rect>
-      <!-- Bottom-right dragged handle (moves with corner) -->
+      <!-- Bottom-right dragged handle -->
       <rect x="-3.5" y="-3.5" width="7" height="7" fill="#0b1120" stroke="#00f3ff" stroke-width="1.5" opacity="0">
-        <animate attributeName="x" values="-3.5;-3.5;486.5;486.5;-3.5" keyTimes="0;0.04;0.22;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="-3.5;-3.5;122.5;122.5;-3.5" keyTimes="0;0.04;0.22;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-3.5;-3.5;486.5;486.5;-3.5;-3.5" keyTimes="0;0.02;0.14;0.89;0.96;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-3.5;-3.5;122.5;122.5;-3.5;-3.5" keyTimes="0;0.02;0.14;0.89;0.96;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.95;0.96;1" dur="20s" repeatCount="indefinite"/>
       </rect>
 
-      <!-- Content appears right as corner drag finishes -->
+      <!-- Frame Tag -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20;0.25;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.89;0.91;1" dur="20s" repeatCount="indefinite"/>
         <text x="18" y="25" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="1.5">FRAME // IDENTITY.HERO</text>
-        <text x="18" y="72" class="sans" font-size="44" font-weight="800" fill="url(#name-grad)" letter-spacing="-0.6">Puranjay Salaria</text>
       </g>
 
-      <!-- Role types in right after -->
-      <g transform="translate(18, 104)" clip-path="url(#clip-role)">
-        <text x="0" y="0" class="sans" font-size="15.5" font-weight="600" fill="#cbd5e1">
-          Full-Stack Engineer • <tspan fill="#00f3ff">Applied AI</tspan> • <tspan fill="#c084fc">Voice-First PWAs</tspan>
-        </text>
+      <!-- Name Typed With Moving Caret -->
+      <g transform="translate(18, 72)">
+        <g clip-path="url(#clip-name)">
+          <text x="0" y="0" class="sans" font-size="44" font-weight="800" fill="url(#name-grad)" letter-spacing="-0.6">Puranjay Salaria</text>
+        </g>
+        <!-- Moving Text Caret -->
+        <rect x="0" y="-36" width="3" height="42" fill="#00f3ff" opacity="0">
+          <animate attributeName="x" values="0;0;345;345;0;0" keyTimes="0;0.14;0.19;0.85;0.89;1" dur="20s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0;0;1;1;0;0" keyTimes="0;0.14;0.19;0.195;0.845;0.85;0.89;0.895;1" dur="20s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Role Typed With Moving Caret -->
+      <g transform="translate(18, 104)">
+        <g clip-path="url(#clip-role)">
+          <text x="0" y="0" class="sans" font-size="15.5" font-weight="600" fill="#cbd5e1">
+            Full-Stack Engineer • <tspan fill="#00f3ff">Applied AI</tspan> • <tspan fill="#c084fc">Voice-First PWAs</tspan>
+          </text>
+        </g>
+        <rect x="0" y="-14" width="2.5" height="18" fill="#00f3ff" opacity="0">
+          <animate attributeName="x" values="0;0;425;425;0;0" keyTimes="0;0.19;0.24;0.82;0.85;1" dur="20s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0;0;1;1;0;0" keyTimes="0;0.19;0.24;0.245;0.815;0.82;0.85;0.855;1" dur="20s" repeatCount="indefinite"/>
+        </rect>
       </g>
     </g>
 
-    <!-- ==================== PIECE 2: ABOUT ME CARD (DRAGGED CORNER-TO-CORNER BY AI COPILOT) ==================== -->
+    <!-- ==================== PIECE 2: ABOUT ME (DRAGGED BY AI COPILOT 0.12->0.24, COLLAPSED 0.82->0.90) ==================== -->
     <g transform="translate(56, 228)">
-      <rect x="0" y="0" width="0" height="0" rx="10" fill="#0b1022" fill-opacity="0.92" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="6 4">
-        <animate attributeName="width" values="0;0;490;490;0" keyTimes="0;0.18;0.36;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="height" values="0;0;196;196;0" keyTimes="0;0.18;0.36;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.18;0.36;0.94;1" dur="12s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="0" height="0" rx="10" fill="#0b1022" fill-opacity="0.92" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="6 4" opacity="0">
+        <animate attributeName="width" values="0;0;490;490;0;0" keyTimes="0;0.12;0.24;0.82;0.90;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="0;0;196;196;0;0" keyTimes="0;0.12;0.24;0.82;0.90;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.12;0.24;0.89;0.90;1" dur="20s" repeatCount="indefinite"/>
       </rect>
 
-      <!-- Label pill pops on -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.34;0.38;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.24;0.82;0.84;1" dur="20s" repeatCount="indefinite"/>
         <rect x="14" y="-10" width="142" height="18" rx="4" fill="#a78bfa"/>
         <text x="85" y="2.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#020617">❖ AboutMe.Props</text>
       </g>
 
-      <!-- Values typed sequentially -->
+      <!-- Typed Lines + Moving Violet Caret -->
       <g transform="translate(20, 36)" class="mono" font-size="12">
         <g clip-path="url(#clip-bio-1)">
           <text x="0" y="0"><tspan fill="#94a3b8">education:</tspan>  <tspan fill="#f8fafc" font-weight="600">"TIET Patiala (Engineering)"</tspan></text>
@@ -184,49 +210,54 @@
         <g clip-path="url(#clip-bio-4)">
           <text x="0" y="102"><tspan fill="#94a3b8">stack:</tspan>      <tspan fill="#fbbf24" font-weight="600">["TypeScript", "Next.js", "AI", "SQL"]</tspan></text>
         </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.76;0.94;1" dur="12s" repeatCount="indefinite"/>
-          <text x="0" y="136"><tspan fill="#94a3b8">mindset:</tspan>    <tspan fill="#f472b6">"Ship fast, test rigorously, craft UX"</tspan><tspan fill="#a78bfa" class="blink"> |</tspan></text>
+        <g clip-path="url(#clip-bio-5)">
+          <text x="0" y="136"><tspan fill="#94a3b8">mindset:</tspan>    <tspan fill="#f472b6">"Ship fast, test rigorously, craft UX"</tspan></text>
         </g>
+
+        <!-- Moving Violet Text Caret across lines 1..5 -->
+        <rect x="0" y="-12" width="2.5" height="16" fill="#a78bfa" opacity="0">
+          <animate attributeName="x" values="0;0;295;0;280;0;290;0;350;0;355;355;0;350;0;290;0;280;0;295;0"
+            keyTimes="0;0.24;0.27;0.271;0.30;0.301;0.33;0.331;0.36;0.361;0.39;0.72;0.74;0.76;0.761;0.78;0.781;0.80;0.801;0.82;1" dur="20s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="-12;-12;-12;22;22;56;56;90;90;124;124;124;90;90;56;56;22;22;-12;-12;-12"
+            keyTimes="0;0.24;0.27;0.271;0.30;0.301;0.33;0.331;0.36;0.361;0.39;0.72;0.74;0.76;0.761;0.78;0.781;0.80;0.801;0.82;1" dur="20s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;1;0;0;1;1;0;0" keyTimes="0;0.24;0.39;0.395;0.715;0.72;0.82;0.825;1" dur="20s" repeatCount="indefinite"/>
+        </rect>
       </g>
     </g>
 
-    <!-- ==================== PIECE 3: TRAITS & STACK CANVAS (DRAGGED CORNER-TO-CORNER BY UI CRAFT) ==================== -->
+    <!-- ==================== PIECE 3: TRAITS & SUMMARY (DRAGGED BY UI CRAFT 0.20->0.32, COLLAPSED 0.66->0.76) ==================== -->
     <g transform="translate(576, 76)">
-      <rect x="0" y="0" width="0" height="0" rx="12" fill="#130820" fill-opacity="0.92" stroke="#ec4899" stroke-width="1.4">
-        <animate attributeName="width" values="0;0;468;468;0" keyTimes="0;0.32;0.50;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="height" values="0;0;220;220;0" keyTimes="0;0.32;0.50;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.32;0.50;0.94;1" dur="12s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="0" height="0" rx="12" fill="#130820" fill-opacity="0.92" stroke="#ec4899" stroke-width="1.4" opacity="0">
+        <animate attributeName="width" values="0;0;468;468;0;0" keyTimes="0;0.20;0.32;0.66;0.76;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="0;0;220;220;0;0" keyTimes="0;0.20;0.32;0.66;0.76;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.20;0.32;0.75;0.76;1" dur="20s" repeatCount="indefinite"/>
       </rect>
 
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.48;0.52;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.30;0.32;0.66;0.68;1" dur="20s" repeatCount="indefinite"/>
         <rect x="14" y="-10" width="154" height="18" rx="4" fill="#ec4899"/>
         <text x="91" y="2.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#ffffff">❖ Profile.Traits</text>
         <text x="20" y="34" class="mono" font-size="10.5" font-weight="700" fill="#f472b6" letter-spacing="1.2">WHAT I BRING TO A TEAM</text>
       </g>
 
-      <!-- Trait Pills snapping in sequentially -->
+      <!-- Trait Pills pop in forward & pop out in reverse -->
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.52;0.56;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.64;0.66;1" dur="20s" repeatCount="indefinite"/>
         <rect x="20" y="52" width="136" height="30" rx="15" fill="#2a1142" stroke="#ec4899" stroke-opacity="0.65"/>
         <text x="88" y="71" text-anchor="middle" class="mono" font-size="11" fill="#fbcfe8">🎙️ Voice-First AI</text>
       </g>
-
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.60;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.36;0.62;0.64;1" dur="20s" repeatCount="indefinite"/>
         <rect x="166" y="52" width="136" height="30" rx="15" fill="#13223d" stroke="#38bdf8" stroke-opacity="0.65"/>
         <text x="234" y="71" text-anchor="middle" class="mono" font-size="11" fill="#bae6fd">⚡ Next.js + TS</text>
       </g>
-
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.60;0.64;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.36;0.38;0.60;0.62;1" dur="20s" repeatCount="indefinite"/>
         <rect x="312" y="52" width="136" height="30" rx="15" fill="#0d2922" stroke="#10b981" stroke-opacity="0.65"/>
         <text x="380" y="71" text-anchor="middle" class="mono" font-size="11" fill="#a7f3d0">🔒 Supabase RLS</text>
       </g>
-
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.64;0.68;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.38;0.40;0.58;0.60;1" dur="20s" repeatCount="indefinite"/>
         <rect x="20" y="96" width="146" height="30" rx="15" fill="#1e1b4b" stroke="#a78bfa" stroke-opacity="0.6"/>
         <text x="93" y="115" text-anchor="middle" class="mono" font-size="11" fill="#ddd6fe">🧠 SQLite FTS5</text>
 
@@ -236,29 +267,27 @@
         <rect x="322" y="96" width="126" height="30" rx="15" fill="#271710" stroke="#f59e0b" stroke-opacity="0.6"/>
         <text x="385" y="115" text-anchor="middle" class="mono" font-size="11" fill="#fde68a">🎮 Gamer</text>
       </g>
-
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.68;0.72;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.40;0.42;0.56;0.58;1" dur="20s" repeatCount="indefinite"/>
         <rect x="20" y="146" width="428" height="54" rx="10" fill="#090d1a" stroke="#334155"/>
         <text x="36" y="170" class="sans" font-size="13" font-weight="600" fill="#f8fafc">28+ Public Repos  •  76 Passing Tests (MunimAI)</text>
         <text x="36" y="189" class="mono" font-size="10.5" fill="#94a3b8">Building software that is fast, accessible &amp; unforgettable.</text>
       </g>
     </g>
 
-    <!-- ==================== PIECE 4: LIVE STATUS & WAVEFORM (DRAGGED CORNER-TO-CORNER BY DEPLOY BOT) ==================== -->
+    <!-- ==================== PIECE 4: LIVE STATUS (DRAGGED BY DEPLOY BOT 0.28->0.40, COLLAPSED 0.58->0.68) ==================== -->
     <g transform="translate(576, 314)">
-      <rect x="0" y="0" width="0" height="0" rx="12" fill="#05231b" stroke="#10b981" stroke-width="1.4">
-        <animate attributeName="width" values="0;0;468;468;0" keyTimes="0;0.48;0.66;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="height" values="0;0;110;110;0" keyTimes="0;0.48;0.66;0.94;1" dur="12s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.48;0.66;0.94;1" dur="12s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="0" height="0" rx="12" fill="#05231b" stroke="#10b981" stroke-width="1.4" opacity="0">
+        <animate attributeName="width" values="0;0;468;468;0;0" keyTimes="0;0.28;0.40;0.58;0.68;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="0;0;110;110;0;0" keyTimes="0;0.28;0.40;0.58;0.68;1" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.28;0.40;0.67;0.68;1" dur="20s" repeatCount="indefinite"/>
       </rect>
 
       <g opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.65;0.70;0.94;1" dur="12s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.39;0.42;0.56;0.59;1" dur="20s" repeatCount="indefinite"/>
         <rect x="14" y="-10" width="144" height="18" rx="4" fill="#10b981"/>
         <text x="86" y="2.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#020617">❖ Status.Live</text>
 
-        <!-- Waveform -->
         <g transform="translate(22, 30)">
           <rect x="0" y="14" width="6" height="18" rx="3" fill="#00f3ff"><animate attributeName="height" values="10;36;10" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="18;5;18" dur="1.0s" repeatCount="indefinite"/></rect>
           <rect x="12" y="8" width="6" height="30" rx="3" fill="#10b981"><animate attributeName="height" values="32;12;32" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="7;17;7" dur="0.85s" repeatCount="indefinite"/></rect>
@@ -274,51 +303,47 @@
       </g>
     </g>
 
-    <!-- ==================== THE 4-CURSOR CREW (EACH DRAGS A CORNER-TO-CORNER BOX & TYPES) ==================== -->
+    <!-- ==================== 4 COLLABORATIVE CURSORS (EXACT TRANSLATE LOCKED TO CORNERS & TYPING) ==================== -->
 
-    <!-- CURSOR 1: Puranjay (Cyan) — Drags Hero Frame (56,76) -> (546,202), then moves to type role -->
+    <!-- CURSOR 1: Puranjay (Cyan) -->
     <g filter="url(#cursor-drop)">
-      <animateMotion dur="12s" repeatCount="indefinite"
-        path="M 56 76 L 56 76 L 546 202 L 420 180 L 420 180 L 56 76"
-        keyPoints="0;0;0.48;0.70;0.96;1"
-        keyTimes="0;0.04;0.22;0.38;0.94;1"
-        calcMode="linear"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="56 76; 56 76; 546 202; 74 148; 419 148; 74 180; 499 180; 510 180; 499 180; 74 180; 419 148; 74 148; 546 202; 56 76; 56 76"
+        keyTimes="0; 0.02; 0.14; 0.141; 0.19; 0.191; 0.24; 0.82; 0.821; 0.85; 0.851; 0.89; 0.891; 0.96; 1"
+        dur="20s" repeatCount="indefinite"/>
       <path d="M 0 0 L 0 18 L 4.5 14 L 8.5 21 L 11 19.5 L 7 12.5 L 13 12.5 Z" fill="#00f3ff" stroke="#ffffff" stroke-width="1.1"/>
       <rect x="13" y="14" width="74" height="19" rx="9.5" fill="#00f3ff"/>
       <text x="50" y="27" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#020617">Puranjay</text>
     </g>
 
-    <!-- CURSOR 2: AI Copilot (Violet) — Drags AboutMe Frame (56,228) -> (546,424), then types values -->
+    <!-- CURSOR 2: AI Copilot (Violet) -->
     <g filter="url(#cursor-drop)">
-      <animateMotion dur="12s" repeatCount="indefinite"
-        path="M 56 228 L 56 228 L 546 424 L 400 364 L 400 364 L 56 228"
-        keyPoints="0;0;0.48;0.72;0.96;1"
-        keyTimes="0;0.18;0.36;0.74;0.94;1"
-        calcMode="linear"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="56 228; 56 228; 546 424; 76 264; 371 264; 356 298; 366 332; 426 366; 431 400; 431 400; 76 400; 356 298; 76 264; 546 424; 56 228; 56 228"
+        keyTimes="0; 0.12; 0.24; 0.241; 0.27; 0.30; 0.33; 0.36; 0.39; 0.72; 0.74; 0.78; 0.82; 0.821; 0.90; 1"
+        dur="20s" repeatCount="indefinite"/>
       <path d="M 0 0 L 0 18 L 4.5 14 L 8.5 21 L 11 19.5 L 7 12.5 L 13 12.5 Z" fill="#a78bfa" stroke="#ffffff" stroke-width="1.1"/>
       <rect x="13" y="14" width="84" height="19" rx="9.5" fill="#a78bfa"/>
       <text x="55" y="27" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#020617">AI Copilot</text>
     </g>
 
-    <!-- CURSOR 3: UI Craft (Pink) — Drags Traits Frame (576,76) -> (1044,296), then snaps pills -->
+    <!-- CURSOR 3: UI Craft (Pink) -->
     <g filter="url(#cursor-drop)">
-      <animateMotion dur="12s" repeatCount="indefinite"
-        path="M 576 76 L 576 76 L 1044 296 L 880 186 L 880 186 L 576 76"
-        keyPoints="0;0;0.50;0.72;0.96;1"
-        keyTimes="0;0.32;0.50;0.72;0.94;1"
-        calcMode="linear"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="576 76; 576 76; 1044 296; 664 143; 810 143; 956 143; 961 187; 810 248; 810 248; 956 143; 664 143; 1044 296; 576 76; 576 76"
+        keyTimes="0; 0.20; 0.32; 0.34; 0.36; 0.38; 0.40; 0.42; 0.56; 0.60; 0.64; 0.66; 0.76; 1"
+        dur="20s" repeatCount="indefinite"/>
       <path d="M 0 0 L 0 18 L 4.5 14 L 8.5 21 L 11 19.5 L 7 12.5 L 13 12.5 Z" fill="#ec4899" stroke="#ffffff" stroke-width="1.1"/>
       <rect x="13" y="14" width="70" height="19" rx="9.5" fill="#ec4899"/>
       <text x="48" y="27" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#ffffff">UI Craft</text>
     </g>
 
-    <!-- CURSOR 4: Deploy Bot (Emerald) — Drags Status Frame (576,314) -> (1044,424), then activates -->
+    <!-- CURSOR 4: Deploy Bot (Emerald) -->
     <g filter="url(#cursor-drop)">
-      <animateMotion dur="12s" repeatCount="indefinite"
-        path="M 576 314 L 576 314 L 1044 424 L 960 356 L 960 356 L 576 314"
-        keyPoints="0;0;0.52;0.72;0.96;1"
-        keyTimes="0;0.48;0.66;0.76;0.94;1"
-        calcMode="linear"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="576 314; 576 314; 1044 424; 940 356; 940 356; 1044 424; 576 314; 576 314"
+        keyTimes="0; 0.28; 0.40; 0.43; 0.56; 0.58; 0.68; 1"
+        dur="20s" repeatCount="indefinite"/>
       <path d="M 0 0 L 0 18 L 4.5 14 L 8.5 21 L 11 19.5 L 7 12.5 L 13 12.5 Z" fill="#10b981" stroke="#ffffff" stroke-width="1.1"/>
       <rect x="13" y="14" width="84" height="19" rx="9.5" fill="#10b981"/>
       <text x="55" y="27" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#020617">Deploy Bot</text>
