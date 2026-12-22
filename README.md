@@ -151,15 +151,15 @@
   <br />
 
 <!-- TICTACTOE:START -->
-Next turn: **❌ X** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset Game](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7Creset&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+start+a+fresh+match%21)
+Next turn: **⭕ O** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset Game](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7Creset&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+start+a+fresh+match%21)
 
 | | | |
 | :---: | :---: | :---: |
-| [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C0%7C0&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+1%2C+column+1%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C0%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+1%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C0%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+1%2C+column+3%21) |
-| [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C0&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+2%2C+column+1%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+2%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+2%2C+column+3%21) |
-| [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C0&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+3%2C+column+1%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+3%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AX%2A%2A+at+row+3%2C+column+3%21) |
+| ❌ | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C0%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+1%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C0%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+1%2C+column+3%21) |
+| [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C0&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+2%2C+column+1%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+2%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C1%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+2%2C+column+3%21) |
+| [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C0&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+3%2C+column+1%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C1&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+3%2C+column+2%21) | [Play](https://github.com/Puranjaysalaria/Puranjaysalaria/issues/new?title=tictactoe%7C2%7C2&body=Just+hit+%2A%2ASubmit+new+issue%2A%2A+to+place+%2A%2AO%2A%2A+at+row+3%2C+column+3%21) |
 
-<sub>0 moves played · powered by GitHub Actions — click any cell and submit the pre-filled issue</sub>
+<sub>1 moves played · powered by GitHub Actions — click any cell and submit the pre-filled issue</sub>
 <!-- TICTACTOE:END -->
 
 </details>
