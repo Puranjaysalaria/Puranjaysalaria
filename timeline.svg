@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 180" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+    <linearGradient id="tl-rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f3ff"/>
+      <stop offset="40%" stop-color="#a78bfa"/>
+      <stop offset="75%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="tl-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="1096" height="176" rx="16" fill="url(#tl-bg)" stroke="url(#tl-rail)" stroke-width="1.3" stroke-opacity="0.55"/>
+
+  <text x="28" y="32" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.6">BUILDER.TIMELINE // 2023 → 2026</text>
+  <text x="1072" y="32" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94a3b8">THAPAR INST. OF ENG. &amp; TECH. (TIET)</text>
+
+  <!-- Main Rail -->
+  <line x1="90" y1="84" x2="1010" y2="84" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="90" y1="84" x2="1010" y2="84" stroke="url(#tl-rail)" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Traveling Pulse Along Timeline -->
+  <circle r="5" cy="84" fill="#ffffff" filter="url(#tl-glow)">
+    <animate attributeName="cx" values="90;1010;90" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: 2023 -->
+  <g transform="translate(135, 0)">
+    <circle cx="0" cy="84" r="9" fill="#0b1224" stroke="#00f3ff" stroke-width="2.5"/>
+    <circle cx="0" cy="84" r="3.5" fill="#00f3ff"/>
+    <text x="0" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#00f3ff">2023</text>
+    <text x="0" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Foundations</text>
+    <text x="0" y="138" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">C++ • Web UI • Git</text>
+    <text x="0" y="153" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748b">Joined TIET &amp; GitHub</text>
+  </g>
+
+  <!-- Node 2: 2025 -->
+  <g transform="translate(415, 0)">
+    <circle cx="0" cy="84" r="9" fill="#0b1224" stroke="#a78bfa" stroke-width="2.5"/>
+    <circle cx="0" cy="84" r="3.5" fill="#a78bfa"/>
+    <text x="0" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#c4b5fd">2025</text>
+    <text x="0" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Full-Stack &amp; APIs</text>
+    <text x="0" y="138" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">React • Node • SQL • EJS</text>
+    <text x="0" y="153" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748b">EazyAssign &amp; Game Shark</text>
+  </g>
+
+  <!-- Node 3: Early 2026 -->
+  <g transform="translate(695, 0)">
+    <circle cx="0" cy="84" r="9" fill="#0b1224" stroke="#ec4899" stroke-width="2.5"/>
+    <circle cx="0" cy="84" r="3.5" fill="#ec4899"/>
+    <text x="0" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#f472b6">Q1–Q2 2026</text>
+    <text x="0" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Product &amp; AI Apps</text>
+    <text x="0" y="138" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">Next.js 15 • Prisma • TS</text>
+    <text x="0" y="153" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748b">AnswerGit • Zorvyn • Tredence</text>
+  </g>
+
+  <!-- Node 4: Late 2026 -->
+  <g transform="translate(965, 0)">
+    <circle cx="0" cy="84" r="9" fill="#0b1224" stroke="#10b981" stroke-width="2.5">
+      <animate attributeName="r" values="8.5;11;8.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="84" r="4" fill="#10b981"/>
+    <text x="0" y="64" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#34d399">Q4 2026</text>
+    <text x="0" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Applied AI Flagships</text>
+    <text x="0" y="138" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">PWA • RLS • FTS5 • Vitest</text>
+    <text x="0" y="153" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748b">Munim AI • Minimi • graveyard-shift</text>
+  </g>
+</svg>

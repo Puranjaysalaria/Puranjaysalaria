@@ -1,0 +1,7 @@
+{
+  "board": ["", "", "", "", "", "", "", "", ""],
+  "turn": "X",
+  "winner": null,
+  "moves": 0,
+  "last_player": null
+}
