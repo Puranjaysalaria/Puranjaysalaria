@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 198" width="100%" height="100%">
+  <defs>
+    <pattern id="bp-grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e6eaef" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="198" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="1" width="1098" height="196" rx="7" fill="url(#bp-grid-l)"/>
+
+  <!-- Header -->
+  <text x="24" y="28" class="mono" font-size="10.5" fill="#656d76" letter-spacing="1.4">FIG. 01 — MUNIM AI · VOICE-TO-LEDGER OFFLINE-FIRST PIPELINE</text>
+  <text x="1076" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#1a7f37">76 / 76 TESTS PASSING</text>
+  <line x1="24" y1="40" x2="1076" y2="40" stroke="#d0d7de" stroke-width="0.8"/>
+
+  <!-- Connector Spine -->
+  <line x1="120" y1="106" x2="980" y2="106" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Subtle Single Request Pulse -->
+  <circle r="3.5" cy="106" fill="#0969da">
+    <animate attributeName="cx" values="110;990" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.08;0.5;0.92;1" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1 -->
+  <g transform="translate(24, 62)">
+    <rect width="184" height="88" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="22" class="mono" font-size="10" fill="#0969da">01 · INPUT</text>
+    <text x="14" y="44" class="sans" font-size="14" font-weight="600" fill="#1f2328">Voice Capture</text>
+    <text x="14" y="64" class="mono" font-size="10.5" fill="#656d76">hi-IN · pa-IN · en-IN</text>
+    <text x="14" y="79" class="mono" font-size="10" fill="#818b98">Web Speech API + STT</text>
+  </g>
+
+  <!-- Node 2 -->
+  <g transform="translate(241, 62)">
+    <rect width="184" height="88" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="22" class="mono" font-size="10" fill="#0969da">02 · PARSE</text>
+    <text x="14" y="44" class="sans" font-size="14" font-weight="600" fill="#1f2328">Hinglish Engine</text>
+    <text x="14" y="64" class="mono" font-size="10.5" fill="#656d76">Synonyms &amp; Stemming</text>
+    <text x="14" y="79" class="mono" font-size="10" fill="#818b98">Disambiguation prompt</text>
+  </g>
+
+  <!-- Node 3 -->
+  <g transform="translate(458, 62)">
+    <rect width="184" height="88" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="22" class="mono" font-size="10" fill="#0969da">03 · VERIFY</text>
+    <text x="14" y="44" class="sans" font-size="14" font-weight="600" fill="#1f2328">2-Step Safety Gate</text>
+    <text x="14" y="64" class="mono" font-size="10.5" fill="#656d76">Voice confirm + Undo</text>
+    <text x="14" y="79" class="mono" font-size="10" fill="#818b98">5s consent audio proof</text>
+  </g>
+
+  <!-- Node 4 -->
+  <g transform="translate(675, 62)">
+    <rect width="184" height="88" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="22" class="mono" font-size="10" fill="#0969da">04 · BUFFER</text>
+    <text x="14" y="44" class="sans" font-size="14" font-weight="600" fill="#1f2328">Offline Queue</text>
+    <text x="14" y="64" class="mono" font-size="10.5" fill="#656d76">IndexedDB + Workbox</text>
+    <text x="14" y="79" class="mono" font-size="10" fill="#818b98">Auto-sync on reconnect</text>
+  </g>
+
+  <!-- Node 5 -->
+  <g transform="translate(892, 62)">
+    <rect width="184" height="88" rx="6" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1"/>
+    <text x="14" y="22" class="mono" font-size="10" fill="#1a7f37">05 · PERSIST</text>
+    <text x="14" y="44" class="sans" font-size="14" font-weight="600" fill="#1f2328">Supabase Postgres</text>
+    <text x="14" y="64" class="mono" font-size="10.5" fill="#656d76">Shop-level RLS</text>
+    <text x="14" y="79" class="mono" font-size="10" fill="#818b98">Private signed storage</text>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="24" y="178" class="mono" font-size="10" fill="#656d76">
+    + 14-day stock velocity prediction  ·  NPCI UPI deep-links  ·  WhatsApp/SMS supplier slips  ·  Staff margin masking
+  </text>
+</svg>
