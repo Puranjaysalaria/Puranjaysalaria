@@ -175,7 +175,7 @@ Next turn: **⭕ O** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset 
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Puranjaysalaria&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&title_color=00f3ff&icon_color=a78bfa&text_color=e2f1ff" alt="GitHub Stats — Commits, PRs, Issues, Stars" />
+        <img width="100%" src="./stats-card.svg" alt="GitHub Stats — Public & Private Commits, PRs, Issues, Stars" />
       </a>
     </td>
     <td width="50%" align="center">
