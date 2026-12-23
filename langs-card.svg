@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="100%" stop-color="#080c18"/>
+    </linearGradient>
+    <clipPath id="lg-bar-clip">
+      <rect x="24" y="58" width="447" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect width="495" height="200" rx="8" fill="url(#lg-bg)"/>
+  <text x="24" y="34" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#00f3ff">Most Used Languages</text>
+  <text x="471" y="34" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#94a3b8">27 own public repos</text>
+
+  <rect x="24" y="58" width="447" height="10" rx="5" fill="#1e293b"/>
+  <g clip-path="url(#lg-bar-clip)">
+    <rect x="24.0" y="58" width="341.3" height="10" fill="#3178c6"/><rect x="365.3" y="58" width="50.9" height="10" fill="#f1e05a"/><rect x="416.2" y="58" width="24.9" height="10" fill="#663399"/><rect x="441.0" y="58" width="12.7" height="10" fill="#e34c26"/><rect x="453.7" y="58" width="11.2" height="10" fill="#a91e50"/><rect x="464.9" y="58" width="6.1" height="10" fill="#336790"/>
+  </g>
+
+  <circle cx="29" cy="92" r="4.5" fill="#3178c6"/><text x="42" y="96" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">TypeScript</text><text x="234" y="96" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">76.4%</text><circle cx="259" cy="92" r="4.5" fill="#f1e05a"/><text x="272" y="96" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">JavaScript</text><text x="464" y="96" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">11.4%</text><circle cx="29" cy="120" r="4.5" fill="#663399"/><text x="42" y="124" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">CSS</text><text x="234" y="124" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">5.6%</text><circle cx="259" cy="120" r="4.5" fill="#e34c26"/><text x="272" y="124" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">HTML</text><text x="464" y="124" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">2.8%</text><circle cx="29" cy="148" r="4.5" fill="#a91e50"/><text x="42" y="152" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">EJS</text><text x="234" y="152" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">2.5%</text><circle cx="259" cy="148" r="4.5" fill="#336790"/><text x="272" y="152" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">PLpgSQL</text><text x="464" y="152" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">1.4%</text>
+
+  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">computed by repo code bytes  ·  updated Dec 23, 2026 · 08:49 UTC</text>
+</svg>

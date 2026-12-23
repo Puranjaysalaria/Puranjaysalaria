@@ -180,23 +180,24 @@ Next turn: **⭕ O** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset 
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="https://streak-stats.demolab.com/?user=Puranjaysalaria&theme=tokyonight&hide_border=true&background=0d1117&ring=00f3ff&fire=ec4899&currStreakLabel=00f3ff" alt="GitHub Contribution Streak" />
+        <img width="100%" src="./streak-card.svg" alt="GitHub Contribution Streak" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Puranjaysalaria&theme=tokyonight" alt="Contribution Activity Timeline" />
+        <img width="100%" src="./summary-card.svg" alt="Contribution Activity Summary" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Puranjaysalaria&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f3ff&text_color=e2f1ff" alt="Top Languages" />
+        <img width="100%" src="./langs-card.svg" alt="Most Used Languages" />
       </a>
     </td>
   </tr>
 </table>
+<sub>All 4 telemetry cards refresh together every 6 hours from one GitHub GraphQL snapshot via <a href="./.github/workflows/stats.yml"><code>stats.yml</code></a></sub>
 </div>
 
 <br />
