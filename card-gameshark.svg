@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 245" width="100%" height="100%">
   <defs>
     <linearGradient id="c8-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#071b24"/>
@@ -9,18 +9,18 @@
       <stop offset="100%" stop-color="#ec4899"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="516" height="196" rx="16" fill="url(#c8-bg)" stroke="url(#c8-border)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="2" y="2" width="516" height="241" rx="16" fill="url(#c8-bg)" stroke="url(#c8-border)" stroke-width="1.5" stroke-opacity="0.7"/>
 
-  <rect x="20" y="18" width="114" height="22" rx="11" fill="#00f3ff" fill-opacity="0.14" stroke="#00f3ff" stroke-opacity="0.5"/>
-  <text x="77" y="33" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#38bdf8">DEAL TRACKER</text>
-  <text x="498" y="33" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#6ee7b7">LIVE APP ↗</text>
+  <rect x="20" y="22" width="114" height="26" rx="13" fill="#00f3ff" fill-opacity="0.14" stroke="#00f3ff" stroke-opacity="0.5"/>
+  <text x="77" y="39" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#38bdf8">DEAL TRACKER</text>
+  <text x="498" y="39" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#6ee7b7">LIVE APP ↗</text>
 
-  <text x="20" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#f8fafc">Game Shark</text>
-  <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#cbd5e1">PC game deal hunter with Metacritic filters,</text>
-  <text x="20" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#94a3b8">wishlist/backlog tracking &amp; Sharky AI helper.</text>
+  <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="27" font-weight="800" fill="#f8fafc">Game Shark</text>
+  <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#cbd5e1">PC game deal hunter with Metacritic filters,</text>
+  <text x="20" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#94a3b8">wishlist/backlog tracking &amp; Sharky AI helper.</text>
 
   <!-- Animated Crosshair & Target Pulse -->
-  <g transform="translate(432, 90)">
+  <g transform="translate(434, 112)">
     <circle cx="0" cy="0" r="24" fill="none" stroke="#00f3ff" stroke-width="1.5" stroke-dasharray="10 6">
       <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
     </circle>
@@ -34,12 +34,12 @@
     <circle cx="0" cy="0" r="3" fill="#ffffff"/>
   </g>
 
-  <g transform="translate(20, 152)" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#e2e8f0">
-    <rect x="0" y="0" width="84" height="24" rx="6" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
-    <text x="42" y="16" text-anchor="middle">JavaScript</text>
-    <rect x="92" y="0" width="52" height="24" rx="6" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
-    <text x="118" y="16" text-anchor="middle">EJS</text>
-    <rect x="152" y="0" width="76" height="24" rx="6" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
-    <text x="190" y="16" text-anchor="middle">REST APIs</text>
+  <g transform="translate(20, 188)" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#e2e8f0">
+    <rect x="0" y="0" width="84" height="30" rx="7" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
+    <text x="42" y="19.5" text-anchor="middle">JavaScript</text>
+    <rect x="92" y="0" width="52" height="30" rx="7" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
+    <text x="118" y="19.5" text-anchor="middle">EJS</text>
+    <rect x="152" y="0" width="76" height="30" rx="7" fill="#0b2430" stroke="#00f3ff" stroke-opacity="0.45"/>
+    <text x="190" y="19.5" text-anchor="middle">REST APIs</text>
   </g>
 </svg>

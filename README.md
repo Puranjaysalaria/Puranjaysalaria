@@ -36,44 +36,44 @@
 ## ⚡ Featured Systems — Click Any Card to Explore
 
 <div align="center">
-<table>
+<table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Puranjaysalaria/MunimAI"><img src="./card-munim.svg" width="100%" alt="Munim AI" /></a>
+      <a href="https://github.com/Puranjaysalaria/MunimAI"><img src="./card-munim.svg?v=3" width="100%" alt="Munim AI" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/MunimAI"><b>Source Code</b></a> · <a href="https://munim-ai-sepia.vercel.app"><b>Live App ↗</b></a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Puranjaysalaria/Minimu_Ch"><img src="./card-minimi.svg" width="100%" alt="Minimi AI" /></a>
+      <a href="https://github.com/Puranjaysalaria/Minimu_Ch"><img src="./card-minimi.svg?v=3" width="100%" alt="Minimi AI" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Minimu_Ch"><b>Source Code ↗</b></a> · SQLite FTS5 + Gemini</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Puranjaysalaria/Repogitanswer"><img src="./card-answergit.svg" width="100%" alt="AnswerGit" /></a>
+      <a href="https://github.com/Puranjaysalaria/Repogitanswer"><img src="./card-answergit.svg?v=3" width="100%" alt="AnswerGit" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Repogitanswer"><b>Source Code ↗</b></a> · Next.js 15 AI Q&amp;A</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://tredence-sjue.onrender.com"><img src="./card-tredence.svg" width="100%" alt="HR Workflow Designer" /></a>
+      <a href="https://tredence-sjue.onrender.com"><img src="./card-tredence.svg?v=3" width="100%" alt="HR Workflow Designer" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Tredence"><b>Source Code</b></a> · <a href="https://tredence-sjue.onrender.com"><b>Live Demo ↗</b></a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Puranjaysalaria/Zorvyn_FinanceDashboard"><img src="./card-zorvyn.svg" width="100%" alt="Zorvyn Finance" /></a>
+      <a href="https://github.com/Puranjaysalaria/Zorvyn_FinanceDashboard"><img src="./card-zorvyn.svg?v=3" width="100%" alt="Zorvyn Finance" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Zorvyn_FinanceDashboard"><b>Source Code ↗</b></a> · Prisma + PostgreSQL</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://joineazy-eight.vercel.app"><img src="./card-joineazy.svg?v=2" width="100%" alt="EazyAssign" /></a>
+      <a href="https://joineazy-eight.vercel.app"><img src="./card-joineazy.svg?v=3" width="100%" alt="EazyAssign" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Joineazy"><b>Source Code</b></a> · <a href="https://joineazy-eight.vercel.app"><b>Live App ↗</b></a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Puranjaysalaria/graveyard-shift"><img src="./card-graveyard.svg" width="100%" alt="graveyard-shift" /></a>
+      <a href="https://github.com/Puranjaysalaria/graveyard-shift"><img src="./card-graveyard.svg?v=3" width="100%" alt="graveyard-shift" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/graveyard-shift"><b>Source Code ↗</b></a> · Vitest + Sonar</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://game-findy.vercel.app"><img src="./card-gameshark.svg" width="100%" alt="Game Shark" /></a>
+      <a href="https://game-findy.vercel.app"><img src="./card-gameshark.svg?v=3" width="100%" alt="Game Shark" /></a>
       <br /><sub><a href="https://github.com/Puranjaysalaria/Game_Findy"><b>Source Code</b></a> · <a href="https://game-findy.vercel.app"><b>Live App ↗</b></a></sub>
     </td>
   </tr>
@@ -171,28 +171,28 @@ Next turn: **⭕ O** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset 
 ## 📊 Live Telemetry — Commits, PRs & Contributions
 
 <div align="center">
-<table>
+<table width="100%">
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./stats-card.svg?v=2" alt="GitHub Stats — Public & Private Commits, PRs, Issues, Stars" />
+        <img width="100%" src="./stats-card.svg?v=3" alt="GitHub Stats — Public & Private Commits, PRs, Issues, Stars" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./streak-card.svg?v=2" alt="GitHub Contribution Streak" />
+        <img width="100%" src="./streak-card.svg?v=3" alt="GitHub Contribution Streak" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./summary-card.svg?v=2" alt="Contribution Activity Summary" />
+        <img width="100%" src="./summary-card.svg?v=3" alt="Contribution Activity Summary" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./langs-card.svg?v=2" alt="Most Used Languages" />
+        <img width="100%" src="./langs-card.svg?v=3" alt="Most Used Languages" />
       </a>
     </td>
   </tr>
