@@ -20,23 +20,23 @@
 
   <g transform="translate(28, 86)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="14.5">
     <text x="0" y="0" fill="#a78bfa">●</text>
-    <text x="20" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">525</tspan> Contributions</text>
+    <text x="20" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">526</tspan> Contributions</text>
 
     <text x="0" y="36" fill="#00f3ff">●</text>
     <text x="20" y="36" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">29</tspan> Public Repos</text>
 
     <text x="0" y="72" fill="#10b981">●</text>
-    <text x="20" y="72" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">42</tspan> Active Days (1y)</text>
+    <text x="20" y="72" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">45</tspan> Active Days (1y)</text>
 
     <text x="0" y="108" fill="#ec4899">●</text>
     <text x="20" y="108" fill="#cbd5e1">Thapar University</text>
   </g>
 
   <line x1="250" y1="188" x2="512" y2="188" stroke="#1e293b" stroke-width="1.2"/>
-  <path d="M 250.0 182.3 L 273.8 170.2 L 297.6 175.4 L 321.5 170.8 L 345.3 186.3 L 369.1 188.0 L 392.9 188.0 L 416.7 188.0 L 440.5 188.0 L 464.4 188.0 L 488.2 76.0 L 512.0 140.9 L 512.0 188 L 250.0 188 Z" fill="url(#sm-area)"/>
-  <path d="M 250.0 182.3 L 273.8 170.2 L 297.6 175.4 L 321.5 170.8 L 345.3 186.3 L 369.1 188.0 L 392.9 188.0 L 416.7 188.0 L 440.5 188.0 L 464.4 188.0 L 488.2 76.0 L 512.0 140.9" fill="none" stroke="url(#sm-line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="512.0" cy="140.9" r="4.5" fill="#00f3ff"/>
+  <path d="M 250.0 181.1 L 273.8 171.3 L 297.6 175.4 L 321.5 170.8 L 345.3 186.3 L 369.1 188.0 L 392.9 188.0 L 416.7 188.0 L 440.5 188.0 L 464.4 188.0 L 488.2 76.0 L 512.0 140.3 L 512.0 188 L 250.0 188 Z" fill="url(#sm-area)"/>
+  <path d="M 250.0 181.1 L 273.8 171.3 L 297.6 175.4 L 321.5 170.8 L 345.3 186.3 L 369.1 188.0 L 392.9 188.0 L 416.7 188.0 L 440.5 188.0 L 464.4 188.0 L 488.2 76.0 L 512.0 140.3" fill="none" stroke="url(#sm-line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="512.0" cy="140.3" r="4.5" fill="#00f3ff"/>
   <text x="250.0" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">Jan</text><text x="321.5" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">Apr</text><text x="392.9" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">Jul</text><text x="464.4" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">Oct</text><text x="512.0" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">Dec</text>
 
-  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">@Puranjaysalaria  ·  joined 2023  ·  Dec 23, 2026 · 09:13 UTC</text>
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">@Puranjaysalaria  ·  joined 2023  ·  Dec 23, 2026 · 09:16 UTC</text>
 </svg>

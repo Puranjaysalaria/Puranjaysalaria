@@ -22,11 +22,11 @@
 
     <text x="0" y="33" fill="#00f3ff" font-weight="700">⑂</text>
     <text x="26" y="33" fill="#cbd5e1" font-weight="600">Total Commits</text>
-    <text x="266" y="33" text-anchor="end" fill="#00f3ff" font-weight="700">492</text>
+    <text x="266" y="33" text-anchor="end" fill="#00f3ff" font-weight="700">493</text>
 
     <text x="0" y="66" fill="#ec4899" font-weight="700">⇄</text>
     <text x="26" y="66" fill="#cbd5e1" font-weight="600">Total PRs</text>
-    <text x="266" y="66" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
+    <text x="266" y="66" text-anchor="end" fill="#f8fafc" font-weight="700">1</text>
 
     <text x="0" y="99" fill="#10b981" font-weight="700">◉</text>
     <text x="26" y="99" fill="#cbd5e1" font-weight="600">Total Issues</text>
@@ -40,10 +40,10 @@
   <g transform="translate(420, 98)">
     <circle cx="0" cy="0" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
     <circle cx="0" cy="0" r="34" fill="none" stroke="url(#st-ring)" stroke-width="6" stroke-dasharray="178 220" stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="8" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800" fill="#e2f1ff">A</text>
+    <text x="0" y="8" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800" fill="#e2f1ff">A-</text>
   </g>
   <rect x="342" y="192" width="24" height="6" rx="4" fill="#6366f1" opacity="0.92"/><text x="354" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">23</text><rect x="386" y="192" width="24" height="6" rx="4" fill="#6366f1" opacity="0.92"/><text x="398" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">24</text><rect x="430" y="180" width="24" height="18" rx="4" fill="#6366f1" opacity="0.92"/><text x="442" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">25</text><rect x="474" y="140" width="24" height="58" rx="4" fill="#00f3ff" opacity="0.92"/><text x="486" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">26</text>
 
-  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">294 public + 198 private commits  ·  Dec 23, 2026 · 09:13 UTC</text>
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">295 public + 198 private commits  ·  Dec 23, 2026 · 09:16 UTC</text>
   <text x="420" y="236" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">YEARLY COMMITS</text>
 </svg>
