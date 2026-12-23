@@ -21,13 +21,13 @@
   <!-- Left Summary Rows -->
   <g transform="translate(24, 68)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5">
     <text x="0" y="0" fill="#a78bfa">●</text>
-    <text x="16" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">524</tspan> Contributions</text>
+    <text x="16" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">525</tspan> Contributions</text>
 
     <text x="0" y="28" fill="#00f3ff">●</text>
     <text x="16" y="28" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">29</tspan> Public Repos</text>
 
     <text x="0" y="56" fill="#10b981">●</text>
-    <text x="16" y="56" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">42</tspan> Active Days (1y)</text>
+    <text x="16" y="56" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">45</tspan> Active Days (1y)</text>
 
     <text x="0" y="84" fill="#ec4899">●</text>
     <text x="16" y="84" fill="#cbd5e1">Thapar University</text>
@@ -35,10 +35,10 @@
 
   <!-- Right Area Chart -->
   <line x1="232" y1="152" x2="470" y2="152" stroke="#1e293b" stroke-width="1"/>
-  <path d="M 232.0 147.6 L 253.6 138.3 L 275.3 142.3 L 296.9 138.8 L 318.5 150.7 L 340.2 152.0 L 361.8 152.0 L 383.5 152.0 L 405.1 152.0 L 426.7 152.0 L 448.4 66.0 L 470.0 116.3 L 470.0 152 L 232.0 152 Z" fill="url(#sm-area)"/>
-  <path d="M 232.0 147.6 L 253.6 138.3 L 275.3 142.3 L 296.9 138.8 L 318.5 150.7 L 340.2 152.0 L 361.8 152.0 L 383.5 152.0 L 405.1 152.0 L 426.7 152.0 L 448.4 66.0 L 470.0 116.3" fill="none" stroke="url(#sm-line)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="470.0" cy="116.3" r="3.5" fill="#00f3ff"/>
+  <path d="M 232.0 146.7 L 253.6 139.2 L 275.3 142.3 L 296.9 138.8 L 318.5 150.7 L 340.2 152.0 L 361.8 152.0 L 383.5 152.0 L 405.1 152.0 L 426.7 152.0 L 448.4 66.0 L 470.0 115.8 L 470.0 152 L 232.0 152 Z" fill="url(#sm-area)"/>
+  <path d="M 232.0 146.7 L 253.6 139.2 L 275.3 142.3 L 296.9 138.8 L 318.5 150.7 L 340.2 152.0 L 361.8 152.0 L 383.5 152.0 L 405.1 152.0 L 426.7 152.0 L 448.4 66.0 L 470.0 115.8" fill="none" stroke="url(#sm-line)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="470.0" cy="115.8" r="3.5" fill="#00f3ff"/>
   <text x="232.0" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">Jan</text><text x="296.9" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">Apr</text><text x="361.8" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">Jul</text><text x="426.7" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">Oct</text><text x="470.0" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">Dec</text>
 
-  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">@Puranjaysalaria  ·  joined 2023  ·  updated Dec 23, 2026 · 08:49 UTC</text>
+  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">@Puranjaysalaria  ·  joined 2023  ·  updated Dec 23, 2026 · 08:51 UTC</text>
 </svg>
