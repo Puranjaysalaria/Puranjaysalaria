@@ -190,18 +190,18 @@ def render_stats_svg(s: dict) -> str:
     max_y = max((v for _, v in recent), default=1) or 1
     bars = []
     for idx, (yr, val) in enumerate(recent):
-        x = 315 + idx * 40
-        h = max(4, int((val / max_y) * 44))
-        y = 160 - h
+        x = 342 + idx * 44
+        h = max(6, int((val / max_y) * 58))
+        y = 198 - h
         color = "#00f3ff" if idx == len(recent) - 1 else "#6366f1"
         bars.append(
-            f'<rect x="{x}" y="{y}" width="20" height="{h}" rx="3" fill="{color}" opacity="0.9"/>'
-            f'<text x="{x + 10}" y="174" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">{str(yr)[-2:]}</text>'
+            f'<rect x="{x}" y="{y}" width="24" height="{h}" rx="4" fill="{color}" opacity="0.92"/>'
+            f'<text x="{x + 12}" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">{str(yr)[-2:]}</text>'
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="100%" height="100%">
   <defs>
     <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="0%" stop-color="#0e1529"/>
       <stop offset="100%" stop-color="#080c18"/>
     </linearGradient>
     <linearGradient id="st-ring" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -210,52 +210,52 @@ def render_stats_svg(s: dict) -> str:
     </linearGradient>
   </defs>
 
-  <rect width="495" height="200" rx="8" fill="url(#st-bg)"/>
-  <text x="24" y="34" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#00f3ff">{html.escape(s["login"])}'s GitHub Stats</text>
-  <rect x="330" y="18" width="142" height="22" rx="11" fill="#06231b" stroke="#10b981" stroke-opacity="0.55"/>
-  <text x="401" y="32.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700" fill="#6ee7b7">PUBLIC + PRIVATE</text>
+  <rect width="540" height="250" rx="10" fill="url(#st-bg)"/>
+  <text x="28" y="42" font-family="'Segoe UI',-apple-system,sans-serif" font-size="19" font-weight="700" fill="#00f3ff">{html.escape(s["login"])}'s GitHub Stats</text>
+  <rect x="364" y="23" width="148" height="26" rx="13" fill="#06231b" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="438" y="39.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#6ee7b7">PUBLIC + PRIVATE</text>
 
-  <g transform="translate(24, 66)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13">
+  <g transform="translate(28, 84)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15">
     <text x="0" y="0" fill="#a78bfa" font-weight="700">★</text>
-    <text x="22" y="0" fill="#cbd5e1" font-weight="600">Total Stars Earned</text>
-    <text x="235" y="0" text-anchor="end" fill="#f8fafc" font-weight="700">{s["stars"]:,}</text>
+    <text x="26" y="0" fill="#cbd5e1" font-weight="600">Total Stars Earned</text>
+    <text x="266" y="0" text-anchor="end" fill="#f8fafc" font-weight="700">{s["stars"]:,}</text>
 
-    <text x="0" y="27" fill="#00f3ff" font-weight="700">⑂</text>
-    <text x="22" y="27" fill="#cbd5e1" font-weight="600">Total Commits (All)</text>
-    <text x="235" y="27" text-anchor="end" fill="#00f3ff" font-weight="700">{s["all_commits"]:,}</text>
+    <text x="0" y="33" fill="#00f3ff" font-weight="700">⑂</text>
+    <text x="26" y="33" fill="#cbd5e1" font-weight="600">Total Commits</text>
+    <text x="266" y="33" text-anchor="end" fill="#00f3ff" font-weight="700">{s["all_commits"]:,}</text>
 
-    <text x="0" y="54" fill="#ec4899" font-weight="700">⇄</text>
-    <text x="22" y="54" fill="#cbd5e1" font-weight="600">Total PRs</text>
-    <text x="235" y="54" text-anchor="end" fill="#f8fafc" font-weight="700">{s["prs"]:,}</text>
+    <text x="0" y="66" fill="#ec4899" font-weight="700">⇄</text>
+    <text x="26" y="66" fill="#cbd5e1" font-weight="600">Total PRs</text>
+    <text x="266" y="66" text-anchor="end" fill="#f8fafc" font-weight="700">{s["prs"]:,}</text>
 
-    <text x="0" y="81" fill="#10b981" font-weight="700">◉</text>
-    <text x="22" y="81" fill="#cbd5e1" font-weight="600">Total Issues</text>
-    <text x="235" y="81" text-anchor="end" fill="#f8fafc" font-weight="700">{s["issues"]:,}</text>
+    <text x="0" y="99" fill="#10b981" font-weight="700">◉</text>
+    <text x="26" y="99" fill="#cbd5e1" font-weight="600">Total Issues</text>
+    <text x="266" y="99" text-anchor="end" fill="#f8fafc" font-weight="700">{s["issues"]:,}</text>
 
-    <text x="0" y="108" fill="#38bdf8" font-weight="700">◈</text>
-    <text x="22" y="108" fill="#cbd5e1" font-weight="600">Public Repos</text>
-    <text x="235" y="108" text-anchor="end" fill="#f8fafc" font-weight="700">{s["public_repos"]:,}</text>
+    <text x="0" y="132" fill="#38bdf8" font-weight="700">◈</text>
+    <text x="26" y="132" fill="#cbd5e1" font-weight="600">Public Repos</text>
+    <text x="266" y="132" text-anchor="end" fill="#f8fafc" font-weight="700">{s["public_repos"]:,}</text>
   </g>
 
-  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">{s["public_commits"]:,} public + {s["private_commits"]:,} private  ·  updated {s["updated"]}</text>
-
-  <g transform="translate(385, 82)">
-    <circle cx="0" cy="0" r="28" fill="none" stroke="#1e293b" stroke-width="5"/>
-    <circle cx="0" cy="0" r="28" fill="none" stroke="url(#st-ring)" stroke-width="5" stroke-dasharray="145 180" stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="18" font-weight="800" fill="#e2f1ff">{s["grade"]}</text>
+  <g transform="translate(420, 98)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="url(#st-ring)" stroke-width="6" stroke-dasharray="178 220" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800" fill="#e2f1ff">{s["grade"]}</text>
   </g>
   {''.join(bars)}
-  <text x="385" y="191" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">YEARLY ACTIVITY</text>
+
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">{s["public_commits"]:,} public + {s["private_commits"]:,} private commits  ·  {s["updated"]}</text>
+  <text x="420" y="236" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">YEARLY COMMITS</text>
 </svg>
 """
 
 
 def render_streak_svg(s: dict) -> str:
     joined = datetime.date.fromisoformat(s["created_date"]).strftime("%b %d, %Y").replace(" 0", " ")
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="100%" height="100%">
   <defs>
     <linearGradient id="sk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="0%" stop-color="#0e1529"/>
       <stop offset="100%" stop-color="#080c18"/>
     </linearGradient>
     <linearGradient id="sk-ring" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -264,45 +264,45 @@ def render_streak_svg(s: dict) -> str:
     </linearGradient>
   </defs>
 
-  <rect width="495" height="200" rx="8" fill="url(#sk-bg)"/>
-  <line x1="165" y1="30" x2="165" y2="168" stroke="#1e293b" stroke-width="1.2"/>
-  <line x1="330" y1="30" x2="330" y2="168" stroke="#1e293b" stroke-width="1.2"/>
+  <rect width="540" height="250" rx="10" fill="url(#sk-bg)"/>
+  <line x1="180" y1="36" x2="180" y2="206" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="360" y1="36" x2="360" y2="206" stroke="#1e293b" stroke-width="1.3"/>
 
   <!-- Left: Total Contributions -->
-  <g transform="translate(82, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
-    <text x="0" y="92" font-size="34" font-weight="800" fill="#e2f1ff">{s["total_contributions"]:,}</text>
-    <text x="0" y="118" font-size="12.5" font-weight="600" fill="#94a3b8">Total Contributions</text>
-    <text x="0" y="138" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#10b981">{joined} – Present</text>
+  <g transform="translate(90, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
+    <text x="0" y="114" font-size="42" font-weight="800" fill="#e2f1ff">{s["total_contributions"]:,}</text>
+    <text x="0" y="146" font-size="14.5" font-weight="600" fill="#cbd5e1">Total Contributions</text>
+    <text x="0" y="170" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#10b981">{joined} – Present</text>
   </g>
 
   <!-- Center: Current Streak -->
-  <g transform="translate(247.5, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
-    <circle cx="0" cy="76" r="40" fill="none" stroke="#1e293b" stroke-width="5"/>
-    <circle cx="0" cy="76" r="40" fill="none" stroke="url(#sk-ring)" stroke-width="5" stroke-dasharray="212 260" stroke-linecap="round" transform="rotate(-122 0 76)"/>
-    <circle cx="0" cy="36" r="8" fill="#080c18"/>
-    <text x="0" y="40" font-size="13" fill="#ec4899">●</text>
-    <text x="0" y="88" font-size="32" font-weight="800" fill="#00f3ff">{s["curr_streak"]:,}</text>
-    <text x="0" y="138" font-size="12.5" font-weight="700" fill="#00f3ff">Current Streak</text>
-    <text x="0" y="156" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#94a3b8">{html.escape(s["curr_range"])}</text>
+  <g transform="translate(270, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
+    <circle cx="0" cy="96" r="48" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="0" cy="96" r="48" fill="none" stroke="url(#sk-ring)" stroke-width="6" stroke-dasharray="254 310" stroke-linecap="round" transform="rotate(-122 0 96)"/>
+    <circle cx="0" cy="48" r="10" fill="#080c18"/>
+    <text x="0" y="53" font-size="15" fill="#ec4899">●</text>
+    <text x="0" y="110" font-size="40" font-weight="800" fill="#00f3ff">{s["curr_streak"]:,}</text>
+    <text x="0" y="172" font-size="14.5" font-weight="700" fill="#00f3ff">Current Streak</text>
+    <text x="0" y="194" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">{html.escape(s["curr_range"])}</text>
   </g>
 
   <!-- Right: Longest Streak -->
-  <g transform="translate(412, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
-    <text x="0" y="92" font-size="34" font-weight="800" fill="#e2f1ff">{s["longest_streak"]:,}</text>
-    <text x="0" y="118" font-size="12.5" font-weight="600" fill="#94a3b8">Longest Streak</text>
-    <text x="0" y="138" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#a78bfa">{html.escape(s["longest_range"])}</text>
+  <g transform="translate(450, 0)" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif">
+    <text x="0" y="114" font-size="42" font-weight="800" fill="#e2f1ff">{s["longest_streak"]:,}</text>
+    <text x="0" y="146" font-size="14.5" font-weight="600" fill="#cbd5e1">Longest Streak</text>
+    <text x="0" y="170" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#a78bfa">{html.escape(s["longest_range"])}</text>
   </g>
 
-  <text x="247.5" y="191" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">synced from GitHub contribution graph  ·  updated {s["updated"]}</text>
+  <text x="270" y="236" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">synced from GitHub contribution graph  ·  {s["updated"]}</text>
 </svg>
 """
 
 
 def render_summary_svg(s: dict) -> str:
-    months = s["monthly"]  # list of (label, count)
+    months = s["monthly"]
     max_m = max((v for _, v in months), default=1) or 1
-    x0, x1 = 232, 470
-    y_bot, y_top = 152, 66
+    x0, x1 = 250, 512
+    y_bot, y_top = 188, 76
     step = (x1 - x0) / max(1, len(months) - 1)
     pts = []
     for i, (_, v) in enumerate(months):
@@ -318,17 +318,17 @@ def render_summary_svg(s: dict) -> str:
         if 0 <= i < len(months):
             px = x0 + i * step
             labels.append(
-                f'<text x="{px:.1f}" y="168" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" fill="#64748b">{months[i][0]}</text>'
+                f'<text x="{px:.1f}" y="208" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#94a3b8">{months[i][0]}</text>'
             )
 
     last_x, last_y = pts[-1]
     display_name = html.escape(s["name"] or s["login"])
     company = html.escape((s["company"] or "TIET Patiala").lstrip("@"))
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="100%" height="100%">
   <defs>
     <linearGradient id="sm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="0%" stop-color="#0e1529"/>
       <stop offset="100%" stop-color="#080c18"/>
     </linearGradient>
     <linearGradient id="sm-area" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -341,33 +341,31 @@ def render_summary_svg(s: dict) -> str:
     </linearGradient>
   </defs>
 
-  <rect width="495" height="200" rx="8" fill="url(#sm-bg)"/>
-  <text x="24" y="34" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#00f3ff">{display_name}</text>
-  <text x="471" y="34" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#6ee7b7">last 12 months</text>
+  <rect width="540" height="250" rx="10" fill="url(#sm-bg)"/>
+  <text x="28" y="42" font-family="'Segoe UI',-apple-system,sans-serif" font-size="19" font-weight="700" fill="#00f3ff">{display_name}</text>
+  <text x="512" y="42" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#6ee7b7">last 12 months</text>
 
-  <!-- Left Summary Rows -->
-  <g transform="translate(24, 68)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="12.5">
+  <g transform="translate(28, 86)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="14.5">
     <text x="0" y="0" fill="#a78bfa">●</text>
-    <text x="16" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["total_contributions"]:,}</tspan> Contributions</text>
+    <text x="20" y="0" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["total_contributions"]:,}</tspan> Contributions</text>
 
-    <text x="0" y="28" fill="#00f3ff">●</text>
-    <text x="16" y="28" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["public_repos"]:,}</tspan> Public Repos</text>
+    <text x="0" y="36" fill="#00f3ff">●</text>
+    <text x="20" y="36" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["public_repos"]:,}</tspan> Public Repos</text>
 
-    <text x="0" y="56" fill="#10b981">●</text>
-    <text x="16" y="56" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["active_days_365"]:,}</tspan> Active Days (1y)</text>
+    <text x="0" y="72" fill="#10b981">●</text>
+    <text x="20" y="72" fill="#cbd5e1"><tspan font-weight="700" fill="#f8fafc">{s["active_days_365"]:,}</tspan> Active Days (1y)</text>
 
-    <text x="0" y="84" fill="#ec4899">●</text>
-    <text x="16" y="84" fill="#cbd5e1">{company}</text>
+    <text x="0" y="108" fill="#ec4899">●</text>
+    <text x="20" y="108" fill="#cbd5e1">{company}</text>
   </g>
 
-  <!-- Right Area Chart -->
-  <line x1="{x0}" y1="{y_bot}" x2="{x1}" y2="{y_bot}" stroke="#1e293b" stroke-width="1"/>
+  <line x1="{x0}" y1="{y_bot}" x2="{x1}" y2="{y_bot}" stroke="#1e293b" stroke-width="1.2"/>
   <path d="{area_d}" fill="url(#sm-area)"/>
-  <path d="{line_d}" fill="none" stroke="url(#sm-line)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="3.5" fill="#00f3ff"/>
+  <path d="{line_d}" fill="none" stroke="url(#sm-line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="4.5" fill="#00f3ff"/>
   {''.join(labels)}
 
-  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">@{html.escape(s["login"])}  ·  joined {s["created_date"][:4]}  ·  updated {s["updated"]}</text>
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">@{html.escape(s["login"])}  ·  joined {s["created_date"][:4]}  ·  {s["updated"]}</text>
 </svg>
 """
 
@@ -375,15 +373,15 @@ def render_summary_svg(s: dict) -> str:
 def render_langs_svg(s: dict) -> str:
     langs = s["langs"]
     total = sum(sz for _, sz, _ in langs) or 1
-    bar_x = 24
-    bar_w = 447
+    bar_x = 28
+    bar_w = 484
     segs = []
     cur = bar_x
     for idx, (name, sz, color) in enumerate(langs):
         w = bar_w * (sz / total)
         if idx == len(langs) - 1:
             w = (bar_x + bar_w) - cur
-        segs.append(f'<rect x="{cur:.1f}" y="58" width="{max(1, w):.1f}" height="10" fill="{color}"/>')
+        segs.append(f'<rect x="{cur:.1f}" y="68" width="{max(1, w):.1f}" height="14" fill="{color}"/>')
         cur += w
 
     legend = []
@@ -391,37 +389,37 @@ def render_langs_svg(s: dict) -> str:
         pct = (sz / total) * 100
         col = idx % 2
         row = idx // 2
-        lx = 24 + col * 230
-        ly = 96 + row * 28
+        lx = 28 + col * 252
+        ly = 118 + row * 38
         legend.append(
-            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}"/>'
-            f'<text x="{lx + 18}" y="{ly}" font-family="\'Segoe UI\',-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#e2f1ff">{html.escape(name)}</text>'
-            f'<text x="{lx + 210}" y="{ly}" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="11.5" fill="#94a3b8">{pct:.1f}%</text>'
+            f'<circle cx="{lx + 6}" cy="{ly - 5}" r="5.5" fill="{color}"/>'
+            f'<text x="{lx + 22}" y="{ly}" font-family="\'Segoe UI\',-apple-system,sans-serif" font-size="14.5" font-weight="600" fill="#e2f1ff">{html.escape(name)}</text>'
+            f'<text x="{lx + 230}" y="{ly}" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#94a3b8">{pct:.1f}%</text>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="100%" height="100%">
   <defs>
     <linearGradient id="lg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="0%" stop-color="#0e1529"/>
       <stop offset="100%" stop-color="#080c18"/>
     </linearGradient>
     <clipPath id="lg-bar-clip">
-      <rect x="24" y="58" width="447" height="10" rx="5"/>
+      <rect x="28" y="68" width="484" height="14" rx="7"/>
     </clipPath>
   </defs>
 
-  <rect width="495" height="200" rx="8" fill="url(#lg-bg)"/>
-  <text x="24" y="34" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#00f3ff">Most Used Languages</text>
-  <text x="471" y="34" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#94a3b8">{s["own_nonfork_repos"]} own public repos</text>
+  <rect width="540" height="250" rx="10" fill="url(#lg-bg)"/>
+  <text x="28" y="42" font-family="'Segoe UI',-apple-system,sans-serif" font-size="19" font-weight="700" fill="#00f3ff">Most Used Languages</text>
+  <text x="512" y="42" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">{s["own_nonfork_repos"]} own public repos</text>
 
-  <rect x="24" y="58" width="447" height="10" rx="5" fill="#1e293b"/>
+  <rect x="28" y="68" width="484" height="14" rx="7" fill="#1e293b"/>
   <g clip-path="url(#lg-bar-clip)">
     {''.join(segs)}
   </g>
 
   {''.join(legend)}
 
-  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">computed by repo code bytes  ·  updated {s["updated"]}</text>
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">computed by repo code bytes  ·  {s["updated"]}</text>
 </svg>
 """
 

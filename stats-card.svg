@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" width="100%" height="100%">
   <defs>
     <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="0%" stop-color="#0e1529"/>
       <stop offset="100%" stop-color="#080c18"/>
     </linearGradient>
     <linearGradient id="st-ring" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -10,40 +10,40 @@
     </linearGradient>
   </defs>
 
-  <rect width="495" height="200" rx="8" fill="url(#st-bg)"/>
-  <text x="24" y="34" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15.5" font-weight="700" fill="#00f3ff">Puranjaysalaria's GitHub Stats</text>
-  <rect x="330" y="18" width="142" height="22" rx="11" fill="#06231b" stroke="#10b981" stroke-opacity="0.55"/>
-  <text x="401" y="32.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700" fill="#6ee7b7">PUBLIC + PRIVATE</text>
+  <rect width="540" height="250" rx="10" fill="url(#st-bg)"/>
+  <text x="28" y="42" font-family="'Segoe UI',-apple-system,sans-serif" font-size="19" font-weight="700" fill="#00f3ff">Puranjaysalaria's GitHub Stats</text>
+  <rect x="364" y="23" width="148" height="26" rx="13" fill="#06231b" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="438" y="39.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#6ee7b7">PUBLIC + PRIVATE</text>
 
-  <g transform="translate(24, 66)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="13">
+  <g transform="translate(28, 84)" font-family="'Segoe UI',-apple-system,sans-serif" font-size="15">
     <text x="0" y="0" fill="#a78bfa" font-weight="700">★</text>
-    <text x="22" y="0" fill="#cbd5e1" font-weight="600">Total Stars Earned</text>
-    <text x="235" y="0" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
+    <text x="26" y="0" fill="#cbd5e1" font-weight="600">Total Stars Earned</text>
+    <text x="266" y="0" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
 
-    <text x="0" y="27" fill="#00f3ff" font-weight="700">⑂</text>
-    <text x="22" y="27" fill="#cbd5e1" font-weight="600">Total Commits (All)</text>
-    <text x="235" y="27" text-anchor="end" fill="#00f3ff" font-weight="700">492</text>
+    <text x="0" y="33" fill="#00f3ff" font-weight="700">⑂</text>
+    <text x="26" y="33" fill="#cbd5e1" font-weight="600">Total Commits</text>
+    <text x="266" y="33" text-anchor="end" fill="#00f3ff" font-weight="700">492</text>
 
-    <text x="0" y="54" fill="#ec4899" font-weight="700">⇄</text>
-    <text x="22" y="54" fill="#cbd5e1" font-weight="600">Total PRs</text>
-    <text x="235" y="54" text-anchor="end" fill="#f8fafc" font-weight="700">1</text>
+    <text x="0" y="66" fill="#ec4899" font-weight="700">⇄</text>
+    <text x="26" y="66" fill="#cbd5e1" font-weight="600">Total PRs</text>
+    <text x="266" y="66" text-anchor="end" fill="#f8fafc" font-weight="700">7</text>
 
-    <text x="0" y="81" fill="#10b981" font-weight="700">◉</text>
-    <text x="22" y="81" fill="#cbd5e1" font-weight="600">Total Issues</text>
-    <text x="235" y="81" text-anchor="end" fill="#f8fafc" font-weight="700">2</text>
+    <text x="0" y="99" fill="#10b981" font-weight="700">◉</text>
+    <text x="26" y="99" fill="#cbd5e1" font-weight="600">Total Issues</text>
+    <text x="266" y="99" text-anchor="end" fill="#f8fafc" font-weight="700">2</text>
 
-    <text x="0" y="108" fill="#38bdf8" font-weight="700">◈</text>
-    <text x="22" y="108" fill="#cbd5e1" font-weight="600">Public Repos</text>
-    <text x="235" y="108" text-anchor="end" fill="#f8fafc" font-weight="700">29</text>
+    <text x="0" y="132" fill="#38bdf8" font-weight="700">◈</text>
+    <text x="26" y="132" fill="#cbd5e1" font-weight="600">Public Repos</text>
+    <text x="266" y="132" text-anchor="end" fill="#f8fafc" font-weight="700">29</text>
   </g>
 
-  <text x="24" y="191" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">294 public + 198 private  ·  updated Dec 23, 2026 · 08:51 UTC</text>
-
-  <g transform="translate(385, 82)">
-    <circle cx="0" cy="0" r="28" fill="none" stroke="#1e293b" stroke-width="5"/>
-    <circle cx="0" cy="0" r="28" fill="none" stroke="url(#st-ring)" stroke-width="5" stroke-dasharray="145 180" stroke-linecap="round" transform="rotate(-90)"/>
-    <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="18" font-weight="800" fill="#e2f1ff">A-</text>
+  <g transform="translate(420, 98)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="url(#st-ring)" stroke-width="6" stroke-dasharray="178 220" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" font-family="'Segoe UI',-apple-system,sans-serif" font-size="22" font-weight="800" fill="#e2f1ff">A</text>
   </g>
-  <rect x="315" y="156" width="20" height="4" rx="3" fill="#6366f1" opacity="0.9"/><text x="325" y="174" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">23</text><rect x="355" y="156" width="20" height="4" rx="3" fill="#6366f1" opacity="0.9"/><text x="365" y="174" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">24</text><rect x="395" y="146" width="20" height="14" rx="3" fill="#6366f1" opacity="0.9"/><text x="405" y="174" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">25</text><rect x="435" y="116" width="20" height="44" rx="3" fill="#00f3ff" opacity="0.9"/><text x="445" y="174" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">26</text>
-  <text x="385" y="191" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#64748b">YEARLY ACTIVITY</text>
+  <rect x="342" y="192" width="24" height="6" rx="4" fill="#6366f1" opacity="0.92"/><text x="354" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">23</text><rect x="386" y="192" width="24" height="6" rx="4" fill="#6366f1" opacity="0.92"/><text x="398" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">24</text><rect x="430" y="180" width="24" height="18" rx="4" fill="#6366f1" opacity="0.92"/><text x="442" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">25</text><rect x="474" y="140" width="24" height="58" rx="4" fill="#00f3ff" opacity="0.92"/><text x="486" y="216" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#94a3b8">26</text>
+
+  <text x="28" y="236" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">294 public + 198 private commits  ·  Dec 23, 2026 · 09:13 UTC</text>
+  <text x="420" y="236" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#64748b">YEARLY COMMITS</text>
 </svg>

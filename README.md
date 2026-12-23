@@ -175,24 +175,24 @@ Next turn: **⭕ O** · last move by **@Puranjaysalaria** &nbsp;·&nbsp; [Reset 
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./stats-card.svg" alt="GitHub Stats — Public & Private Commits, PRs, Issues, Stars" />
+        <img width="100%" src="./stats-card.svg?v=2" alt="GitHub Stats — Public & Private Commits, PRs, Issues, Stars" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./streak-card.svg" alt="GitHub Contribution Streak" />
+        <img width="100%" src="./streak-card.svg?v=2" alt="GitHub Contribution Streak" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./summary-card.svg" alt="Contribution Activity Summary" />
+        <img width="100%" src="./summary-card.svg?v=2" alt="Contribution Activity Summary" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Puranjaysalaria">
-        <img width="100%" src="./langs-card.svg" alt="Most Used Languages" />
+        <img width="100%" src="./langs-card.svg?v=2" alt="Most Used Languages" />
       </a>
     </td>
   </tr>
