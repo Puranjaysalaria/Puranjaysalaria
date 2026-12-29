@@ -123,11 +123,11 @@
 <!-- RECENT-ACTIVITY:START -->
 | Date | Repository | Latest Commit | Lang |
 | :--- | :--- | :--- | :--- |
+| `2026-12-28` | [**Chai-Spy**](https://github.com/Puranjaysalaria/Chai-Spy) | Upgrade events saved before the tournament release on load | `TypeScript` |
 | `2026-12-19` | [**graveyard-shift**](https://github.com/Puranjaysalaria/graveyard-shift) | Stage 1: TypeScript skeleton with Vitest coverage, ESLint and Sonar c... | `TypeScript` |
 | `2026-11-30` | [**MunimAI**](https://github.com/Puranjaysalaria/MunimAI) | Pause wake word during Undo/Proof/BillScan modals and block Supabase... | `TypeScript` |
 | `2026-11-11` | [**Minimu_Ch**](https://github.com/Puranjaysalaria/Minimu_Ch) | fix: resolve over-answering, tabular formatting, atomic memory supers... | `TypeScript` |
 | `2026-05-02` | [**OT_LAB**](https://github.com/Puranjaysalaria/OT_LAB) | Refactor transportation problem logic and outputs | `—` |
-| `2026-04-22` | [**Tredence**](https://github.com/Puranjaysalaria/Tredence) | docs: simplify README by removing architectural technical documentati... | `TypeScript` |
 <!-- RECENT-ACTIVITY:END -->
 
 <sub>Auto-updated every 6 hours via <a href="./.github/workflows/activity.yml"><code>activity.yml</code></a></sub>
