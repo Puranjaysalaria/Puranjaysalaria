@@ -123,7 +123,7 @@
 <!-- RECENT-ACTIVITY:START -->
 | Date | Repository | Latest Commit | Lang |
 | :--- | :--- | :--- | :--- |
-| `2026-12-28` | [**Chai-Spy**](https://github.com/Puranjaysalaria/Chai-Spy) | Upgrade events saved before the tournament release on load | `TypeScript` |
+| `2026-12-29` | [**Chai-Spy**](https://github.com/Puranjaysalaria/Chai-Spy) | Stop the iPhone long-press callout on the peek buttons | `TypeScript` |
 | `2026-12-19` | [**graveyard-shift**](https://github.com/Puranjaysalaria/graveyard-shift) | Stage 1: TypeScript skeleton with Vitest coverage, ESLint and Sonar c... | `TypeScript` |
 | `2026-11-30` | [**MunimAI**](https://github.com/Puranjaysalaria/MunimAI) | Pause wake word during Undo/Proof/BillScan modals and block Supabase... | `TypeScript` |
 | `2026-11-11` | [**Minimu_Ch**](https://github.com/Puranjaysalaria/Minimu_Ch) | fix: resolve over-answering, tabular formatting, atomic memory supers... | `TypeScript` |
